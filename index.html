@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>TercihLab — KPSS Tercih Simülasyonu</title>
+  <meta name="description" content="KPSS puanınızla tercih listesi simülasyonu: geçme olasılığı, dengeli liste önerisi ve muhtemel yerleşim noktanız.">
+  <meta name="theme-color" content="#1f4e79">
+  <meta name="color-scheme" content="light">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="TercihLab">
+  <meta name="application-name" content="TercihLab">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="baslik-satir">
+      <div>
+        <h1>TercihLab</h1>
+        <p class="slogan">Puanını yaz, olasılığı gör, dengeli tercih listesi kur.</p>
+      </div>
+      <div class="baslik-sag">
+        <button type="button" id="temaBtn" class="kur" aria-pressed="false" title="Karanlık / açık tema">🌙 Karanlık</button>
+        <button type="button" id="kurBtn" class="kur" hidden>⬇ Uygulamayı yükle</button>
+        <div class="geri-sayim" id="geriSayim">
+          <span class="geri-sayim-etiket" id="geriSayimEtiket">Merkezi Yerleştirme Tercihleri</span>
+          <span class="geri-sayim-sayi" id="geriSayimGun">—</span>
+          <span class="geri-sayim-birim" id="geriSayimMetin"></span>
+        </div>
+      </div>
+    </div>
+    <nav>
+      <button data-tab="profil" class="active"><span class="nav-uzun">1 · Profilim</span><span class="nav-kisa">Profilim</span></button>
+      <button data-tab="simulasyon"><span class="nav-uzun">2 · Simülasyon</span><span class="nav-kisa">Simülasyon</span></button>
+      <button data-tab="tercih"><span class="nav-uzun">3 · Tercih Listem</span><span class="nav-kisa">Tercihlerim</span> <span id="tercihSayi" class="sayi">0</span></button>
+      <button data-tab="kadrolar"><span class="nav-uzun">Kadrolar</span><span class="nav-kisa">Kadrolar</span></button>
+    </nav>
+  </header>
+
+  <div class="uyari-serit" id="veriUyari">
+    📊 <strong>Gerçek ÖSYM verisi:</strong> <span id="veriUyariMetin">Yerleştirme sonuçlarından derlenmiştir.</span>
+    KPSS-2026/2 kılavuzu henüz yayımlanmadığı için bu dönemin tabanları geçmiş dönemlerden projekte edilir;
+    kılavuz çıktığında kontenjanları girince değerler otomatik olarak kesinleşir.
+  </div>
+
+  <div class="uyari-serit uyari-kohort" id="kohortUyari" hidden>
+    ⚠ <strong>Farklı KPSS dönemi:</strong> 2026/2 tercihleri <strong>2026-KPSS</strong> puanlarıyla yapılacak; geçmiş dönem
+    tabanları <strong>2024-KPSS</strong> ait. Taban puanlar puan türleri arasında birebir kıyaslanamaz — tahminler
+    dönemler arası sapma içerebilir.
+  </div>
+
+  <div class="uyari-serit uyari-cevrimdisi" id="cevrimdisi" hidden>
+    📴 <strong>Çevrimdışısınız.</strong> Uygulama kayıtlı verilerle çalışmaya devam ediyor; bağlantı gelince
+    kılavuz/takvim bilgileri tazelenir.
+  </div>
+
+  <main>
+    <!-- ================= PROFİL ================= -->
+    <section id="tab-profil" class="tab active">
+      <div class="card">
+        <h2>Profilim</h2>
+        <p class="aciklama">Bilgilerinizi girin. Simülasyon ve tercih analizi bu değerlere göre çalışır.</p>
+        <form id="profilForm">
+          <div class="row">
+            <label>KPSS türü
+              <select id="pTuru"></select>
+            </label>
+            <label>KPSS puanınız
+              <input type="text" id="pPuan" inputmode="decimal" placeholder="ör. 84,50">
+            </label>
+          </div>
+          <div class="row">
+            <label>Mezuniyet dalı / alan (sadece Lisans)
+              <select id="pAlan"></select>
+            </label>
+            <label>Öğrenim yılı
+              <select id="pYil">
+                <option value="">Seçiniz</option>
+                <option>2026</option>
+                <option>2027</option>
+                <option>2028</option>
+              </select>
+            </label>
+          </div>
+          <div class="grup">
+            <span class="grup-baslik">Öncelikli şehirleriniz (opsiyonel)</span>
+            <p class="aciklama" style="margin-bottom:8px">
+              Virgülle ayırın. Yalnızca bu illerde açılan kadrolar gösterilir;
+              <strong>boş bırakırsanız tümü</strong> görünür.
+            </p>
+            <input type="text" id="pSehir" placeholder="ör. Ankara, İstanbul, İzmir">
+          </div>
+          <button type="submit" class="primary">Profili Kaydet</button>
+          <p id="profilMsg" class="msg"></p>
+        </form>
+      </div>
+
+      <div class="card">
+        <h2>Nasıl çalışır?</h2>
+        <ol class="nasil">
+          <li><strong>Profilinizi girin</strong> — KPSS türünüz ve puanınız.</li>
+          <li><strong>Simülasyonu çalıştırın</strong> — her kadro için geçme olasılığınızı görün.</li>
+          <li><strong>Tercih listenizi kurun</strong> — sizi en çok ilgilendirenleri sıralayın.</li>
+          <li><strong>Dengeyi kontrol edin</strong> — garanti / gerçekçi / riskli dağılımı önerilen aralıkta mı?</li>
+          <li><strong>Muhtemel noktanızı görün</strong> — listenizi sırayla yürüten simülasyon, büyük olasılıkla nerede yerleşeceğinizi söyler.</li>
+        </ol>
+        <p class="aciklama" style="margin-top:12px">
+          Olasılık hesabı; son yılların taban puan ortalaması, yıllık değişim eğilimi, kadro volatilitesi
+          (puanların ne kadar oynadığı) ve kontenjan trendi birleştirilerek hesaplanır.
+        </p>
+      </div>
+    </section>
+
+    <!-- ================= SİMÜLASYON ================= -->
+    <section id="tab-simulasyon" class="tab">
+      <div id="pencereKutu" class="pencere"></div>
+
+      <div id="simArac">
+      <div class="card">
+        <h2>Simülasyon</h2>
+        <p class="aciklama" id="simOzet"></p>
+
+        <div class="mod-satir">
+          <label class="mod-donem">Hedef dönem
+            <select id="hedefDonem"></select>
+          </label>
+          <p class="mod-not" id="modNot"></p>
+        </div>
+
+        <div class="senaryo">
+          <div class="senaryo-baslik">
+            <span>Senaryo: puanım artarsa</span>
+            <strong id="senaryoDeger">+0,0</strong>
+          </div>
+          <input type="range" id="senaryo" min="0" max="15" step="0.5" value="0">
+          <p class="senaryo-ipucu">Örn. son testlerde 5 puan yükseldiğini düşünün — olasılıklar anında güncellenir.</p>
+        </div>
+
+        <div class="senaryo senaryo-taban">
+          <div class="senaryo-baslik">
+            <span>Senaryo: taban puanları değişirse (rekabet)</span>
+            <strong id="tabanSenDeger">±0,0</strong>
+          </div>
+          <input type="range" id="tabanSenaryo" min="-10" max="10" step="0.5" value="0">
+          <p class="senaryo-ipucu">
+            Kontenjanlar daralırsa tabanlar yükselir, başvuru patlarsa düşer.
+            <strong>+5</strong> = tüm beklenen tabanlar 5 puan yukarıda gibi düşünün.
+          </p>
+        </div>
+
+        <div id="kivasKutu" class="card ic" hidden>
+          <h3>⚖️ Kadro kıyası <button type="button" class="kapat" id="kivasTemizle" title="Kıyası temizle">×</button></h3>
+          <div id="kivasIcerik"></div>
+        </div>
+
+        <div class="filtreler">
+          <input type="text" id="fArama" placeholder="🔍 Kurum, kadro, şehir veya ÖSYM kodu ara...">
+          <select id="fTuru"><option value="">Tüm KPSS türleri</option></select>
+          <select id="fAlan"><option value="">Tüm alanlar</option></select>
+          <select id="fIstihdam"><option value="">Tüm istihdam türleri</option></select>
+          <select id="fSehir"><option value="">Tüm iller</option></select>
+          <select id="fSirala">
+            <option value="olasilik">Olabilirliğe göre sırala</option>
+            <option value="taban">Taban puana göre sırala</option>
+            <option value="kontenjan">Kontenjana göre sırala</option>
+            <option value="sehir">İle göre sırala</option>
+            <option value="kurum">Kuruma göre sırala</option>
+          </select>
+        </div>
+        <p id="simSayi" class="aciklama" aria-live="polite"></p>
+      </div>
+
+      <div class="card" id="dagilimKutu" hidden>
+        <h3>📉 Beklenen taban puanı dağılımı</h3>
+        <div id="dagilimGrafik"></div>
+        <p class="aciklama" id="dagilimNot" style="margin-bottom:0"></p>
+      </div>
+
+      <ul id="simList" class="list"></ul>
+      </div><!-- /simArac -->
+    </section>
+
+    <!-- ================= TERCİH LİSTEM ================= -->
+    <section id="tab-tercih" class="tab">
+      <div id="pencereSerit" class="uyari-serit" hidden></div>
+      <div class="card">
+        <h2>Otomatik liste önerisi</h2>
+        <p class="aciklama">
+          Puanınıza ve mevcut filtrelerinize göre <strong>garanti · gerçekçi · riskli</strong> dengesini
+          kurar, en uygun kadroları seçer ve <strong>iddialıdan başlayacak şekilde</strong> sıralar.
+          (Puanınız yeterse en üsttekine yerleşirsiniz; yetmezse alttakilere düşersiniz —
+          yerleşebilme olasılığınız sıradan bağımsızdır, bu sıra sizi en iyi sonuca götürür.)
+        </p>
+        <div class="row aksiyon">
+          <button class="primary" data-oneri="dengeli">⚖️ Dengeli liste öner</button>
+          <button class="secondary" data-oneri="garanti">🛡️ Garanti ağırlıklı</button>
+          <button class="secondary" data-oneri="iddiali">🚀 İddialı (hedefli)</button>
+        </div>
+        <p id="oneriMsg" class="msg"></p>
+      </div>
+
+      <div class="card">
+        <h2>Tercih Listem</h2>
+        <p class="aciklama">
+          Liste <strong>sıra önemlidir</strong>: ÖSYM sizi, puanınızın taban puana yettiği ilk tercihinizde yerleştirir.
+          Bu yüzden sıralamayı <strong>istek önceliğinize</strong> göre yapın — en çok istediğiniz en üste.
+        </p>
+
+        <div class="senaryo">
+          <div class="senaryo-baslik">
+            <span>Senaryo: puanım artarsa</span>
+            <strong id="senaryoDeger2">+0,0</strong>
+          </div>
+          <input type="range" id="senaryo2" min="0" max="15" step="0.5" value="0">
+        </div>
+
+        <div id="yerlesimKutu" class="yerlesim"></div>
+
+        <div id="dengeKutu" class="denge"></div>
+
+        <div class="card ic" id="mcKutu">
+          <h3>🎲 Monte Carlo doğrulaması</h3>
+          <p class="aciklama">
+            Analitik hesap her kadroyu bağımsız değerlendirir; oysa gerçek yerleştirmede taban puanlar
+            birlikte oynar. <strong>5.000 rastgele çekiliş</strong>, listenizin gerçek davranışını
+            simüle eder ve analitiğin ne kadar güvenilir olduğunu gösterir.
+          </p>
+          <div class="aksiyon"><button id="mcBtn" class="secondary">5.000 çekiliş yap</button></div>
+          <div id="mcSonuc"></div>
+        </div>
+
+        <div class="row aksiyon">
+          <button id="kopyalaBtn" class="primary">📋 Analizi kopyala</button>
+          <button id="csvBtn" class="secondary">📄 CSV indir</button>
+          <button id="temizleBtn" class="secondary">Listeyi temizle</button>
+        </div>
+        <p id="tercihMsg" class="msg"></p>
+      </div>
+
+      <ul id="tercihList" class="list"></ul>
+      <div id="tercihBos" class="card bos-kutu">
+        <p class="bos">Henüz tercih eklenmedi.</p>
+        <button class="primary" data-tab-link="simulasyon">Simülasyondan kadro ekle →</button>
+      </div>
+    </section>
+
+    <!-- ================= KADROLAR ================= -->
+    <section id="tab-kadrolar" class="tab">
+      <div class="card">
+        <h2>Kadro Veritabanı</h2>
+        <p class="aciklama">
+          <span id="veriBilgi">Gerçek ÖSYM yerleştirme verisi.</span>
+          Yeni dönem kılavuzu çıktığında bu dönemin kontenjanlarını/tabanlarını
+          <strong>satır ekleyerek</strong> girin, JSON olarak dışa aktarıp yedekleyin.
+        </p>
+        <div class="row aksiyon">
+          <button id="disaAktar" class="secondary">⬇ JSON dışa aktar</button>
+          <button id="csvKadro" class="secondary">📄 Kadroları CSV indir</button>
+          <label class="file-btn">⬆ JSON içe aktar
+            <input type="file" id="iceAktar" accept="application/json" hidden>
+          </label>
+          <button id="ornekDon" class="secondary danger">Özgün ÖSYM verisine dön</button>
+        </div>
+        <p id="kadroMsg" class="msg"></p>
+      </div>
+
+      <div class="card">
+        <h2>📊 Dönem özeti</h2>
+        <div id="donemOzet" class="donem-ozet"></div>
+        <p class="aciklama">
+          Değerler kayıtlı kadrolardan toplanmıştır. Doluluk = yerleşen / kontenjan;
+          %100'ün altı, açılan kadronun boş kaldığını gösterir.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>📋 Toplu dönem girişi</h2>
+        <p class="aciklama">
+          Kılavuz çıktığında tek tek uğraşmayın: her satıra <strong>kurum; kadro; taban puan; kontenjan</strong>
+          yazıp yapıştırın (ayırıcı olarak <code>;</code>, <code>tab</code> veya <code>,</code> kullanılabilir).
+          Eşleşen kadroların hedef dönem satırı güncellenir.
+        </p>
+        <textarea id="topluGiris" rows="6" placeholder="Adalet Bakanlığı; Mübaşir; 78,45; 12&#10;Adalet Bakanlığı; İcra Memuru; 82,10; 40"></textarea>
+        <div class="row aksiyon">
+          <button id="topluUygula" class="primary">Satırları uygula</button>
+          <button id="topluOrnek" class="secondary">Örnek doldur</button>
+        </div>
+        <p id="topluMsg" class="msg"></p>
+      </div>
+
+      <details class="kunye">
+        <summary>JSON yedekleme</summary>
+        <p class="aciklama" id="yedekNot"></p>
+        <div class="row aksiyon">
+          <button id="disaAktar2" class="secondary">⬇ JSON indir (yedek)</button>
+        </div>
+      </details>
+
+      <div class="card">
+        <h2 id="kadroFormBaslik">Yeni kadro ekle</h2>
+        <form id="kadroForm">
+          <input type="hidden" id="kId">
+          <div class="row">
+            <label>Kurum <input type="text" id="kKurum" required placeholder="ör. Adalet Bakanlığı"></label>
+            <label>Kadro <input type="text" id="kKadro" required placeholder="ör. Mübaşir"></label>
+          </div>
+          <div class="row">
+            <label>KPSS türü
+              <select id="kTurler" multiple size="3"></select>
+            </label>
+            <label>Alan
+              <select id="kAlan"></select>
+            </label>
+            <label>İller (virgülle · boş = tüm Türkiye)
+              <input type="text" id="kSehir" placeholder="ör. Ankara, Kırıkkale">
+            </label>
+          </div>
+
+          <details class="kunye" id="kunyeKutu">
+            <summary>Kadro künyesi — puan türü, istihdam, ÖSYM kodu</summary>
+            <p class="aciklama kunye-ipucu">
+              Bu alanlar ÖSYM kılavuzuyla birebir eşleştirmenizi kolaylaştırır.
+              Kaydedilmese de simülasyon çalışır; yalnızca gösterim ve doğrulama için vardır.
+            </p>
+            <div class="row">
+              <label>İlan edilen puan türü
+                <select id="kPuanTuru">
+                  <option value="">— belirtilmedi —</option>
+                  <option value="P3">P3 (Lisans)</option>
+                  <option value="P93">P93 (Önlisans)</option>
+                  <option value="P94">P94 (Ortaöğretim)</option>
+                </select>
+              </label>
+              <label>İstihdam
+                <select id="kIstihdam">
+                  <option value="">— belirtilmedi —</option>
+                  <option value="MEMUR">MEMUR</option>
+                  <option value="SÖZLEŞMELİ PERSONEL">SÖZLEŞMELİ PERSONEL</option>
+                  <option value="KİT SÖZLEŞMELİ PERSONEL">KİT SÖZLEŞMELİ PERSONEL</option>
+                </select>
+              </label>
+              <label>Hizmet sınıfı
+                <input type="text" id="kHizmet" placeholder="ör. GİH, TH, AH">
+              </label>
+            </div>
+            <div class="row">
+              <label>ÖSYM kadro kodları (virgülle)
+                <input type="text" id="kKodlar" placeholder="ör. 301015743, 301015750">
+              </label>
+              <label>Nitelik kodları (virgülle)
+                <input type="text" id="kNitelik" placeholder="ör. 4419, 7205">
+              </label>
+            </div>
+          </details>
+          <div class="grup">
+            <span class="grup-baslik">Dönem taban puanları ve kontenjanları</span>
+            <p class="aciklama donem-ipucu">
+              Her satır bir yerleştirme dönemidir (ör. <code>2025/2</code>).
+              <strong>Hedef dönem</strong> satırına bu dönemin kontenjanını — sonuçlar
+              açıklandıysa taban puanını da — girin; hesaplama bu değerleri öncelikli kullanır.
+            </p>
+            <div id="donemSatirlar" class="donem-satirlar"></div>
+            <button type="button" id="donemEkle" class="secondary">+ Dönem ekle</button>
+          </div>
+          <div class="row">
+            <button type="submit" class="primary">Kaydet</button>
+            <button type="button" id="kadroIptal" class="secondary">Temizle</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="card">
+        <h2 id="kadroListeBaslik">Kayıtlı kadrolar</h2>
+        <ul id="kadroList" class="list"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>TercihLab · KPSS merkezi yerleştirme simülasyonu — tahminler kesin sonuç değildir, ÖSYM kılavuzu esastır.</p>
+    <p class="footer-kur">Uygulama çevrimdışı da çalışır. Adres çubuğundaki <strong>↓</strong> ya da ⋮ menüsünden <strong>“Ana ekrana ekle / Uygulamayı yükle”</strong> ile telefona kurabilirsiniz.</p>
+  </footer>
+
+  <!-- ================= KADRO DETAY ================= -->
+  <div id="kadroDetay" class="modal" hidden>
+    <div class="modal-govde detay-govde" role="dialog" aria-modal="true" aria-label="Kadro detayı">
+      <button type="button" class="modal-kapat" id="detayKapat" aria-label="Kapat">×</button>
+      <div id="detayIcerik"></div>
+    </div>
+  </div>
+
+  <!-- ================= İLK ÇALIŞTIRMA REHBERİ ================= -->
+  <div id="rehber" class="modal" hidden>
+    <div class="modal-govde" role="dialog" aria-modal="true" aria-labelledby="rehberBaslik">
+      <h2 id="rehberBaslik">👋 TercihLab'e hoş geldiniz</h2>
+      <ol class="nasil">
+        <li><strong>Profilinizi girin</strong> — KPSS türünüz, puanınız ve (opsiyonel) öncelikli şehirleriniz.</li>
+        <li><strong>Tercih dönemi durumunu görün</strong> — merkezi atama penceresi açıksa tüm sıralama
+            araçları hazır; kapalıysa geri sayım ve kılavuz adımları ekranda olur.</li>
+        <li><strong>Simülasyonu inceleyin</strong> — her kadro için geçme olasılığınız, beklenen taban
+            ve "kaç puan lazım" eşikleri birlikte gösterilir.</li>
+        <li><strong>Tek tıkla dengeli liste kurun</strong> — garanti · gerçekçi · riskli dağılımıyla
+            otomatik öneri; ardından <strong>Monte Carlo</strong> ile 5.000 çekilişte doğrulayın.</li>
+        <li><strong>Sıralamayı sürükleyerek değiştirin</strong>, analizi kopyalayıp JSON olarak yedekleyin.</li>
+      </ol>
+      <p class="aciklama">
+        Kısayollar: <kbd>1</kbd>–<kbd>4</kbd> sekmeler · <kbd>?</kbd> bu rehber · <kbd>Esc</kbd> kapat.
+      </p>
+      <div class="aksiyon">
+        <button id="rehberKapat" class="primary">Başlayalım →</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

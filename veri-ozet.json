@@ -1,0 +1,39 @@
+{
+  "ozet": {
+    "erisilen": [
+      "2024-1: 919 kadro kodu → 919 satır işlendi",
+      "2024-2: 864 kadro kodu → 864 satır işlendi",
+      "2025-1: 1391 kadro kodu → 1391 satır işlendi",
+      "2025-2: 1808 kadro kodu → 1808 satır işlendi",
+      "2026-1: 1106 kadro kodu → 1106 satır işlendi"
+    ],
+    "basarisiz": [],
+    "toplamKombinasyon": 695,
+    "ikiDonemUzeri": 229,
+    "puansiz": 0,
+    "dataJSYazilan": 695,
+    "guncel2026_1": 209,
+    "ayrikAd": 92,
+    "alanDagilimi": {
+      "Genel": 522,
+      "A": 50,
+      "C": 105,
+      "B": 6,
+      "D": 11,
+      "E": 1
+    },
+    "kadroKoduOlan": 695,
+    "istihdamOlan": 570,
+    "hizmetOlan": 348,
+    "nitelikOlan": 693,
+    "tekIlOlan": 540,
+    "ucIlveFazla": 113
+  },
+  "donemSayilari": [
+    "2024-1: 919 kadro kodu → 919 satır işlendi",
+    "2024-2: 864 kadro kodu → 864 satır işlendi",
+    "2025-1: 1391 kadro kodu → 1391 satır işlendi",
+    "2025-2: 1808 kadro kodu → 1808 satır işlendi",
+    "2026-1: 1106 kadro kodu → 1106 satır işlendi"
+  ]
+}

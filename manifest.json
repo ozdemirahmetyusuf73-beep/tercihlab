@@ -1,0 +1,24 @@
+{
+  "name": "TercihLab — KPSS Tercih Simülasyonu",
+  "short_name": "TercihLab",
+  "description": "KPSS puanınızla tercih listesi simülasyonu: geçme olasılığı, dengeli liste önerisi ve muhtemel yerleşim noktanız.",
+  "lang": "tr",
+  "dir": "ltr",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f9",
+  "theme_color": "#1f4e79",
+  "categories": ["education", "utilities"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Simülasyon", "short_name": "Simülasyon", "url": "./?sekme=simulasyon" },
+    { "name": "Tercih Listem", "short_name": "Tercihlerim", "url": "./?sekme=tercih" }
+  ]
+}

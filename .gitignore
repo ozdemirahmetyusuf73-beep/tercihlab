@@ -1,0 +1,8 @@
+# Geçici / yerel dosyalar
+_ham-veri/
+_kontrol.js
+_mobil-test.html
+node_modules/
+*.log
+.DS_Store
+Thumbs.db

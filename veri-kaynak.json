@@ -1,0 +1,3171 @@
+{
+  "kaynak": "ÖSYM yerleştirme sonuçları (en küçük/en büyük puanlar), kadroatlasi.com.tr üzerinden derlenmiştir",
+  "toplanmaTarihi": "2026-12-09",
+  "donemler": [
+    {
+      "donem": "2023-1",
+      "osymDonem": "KPSS-2023/1",
+      "sonucTarihi": "2023-07-26",
+      "kaynakUrl": "https://www.osym.gov.tr/kpss20231-bazi-kamu-kurum-ve-kuruluslarin-kadro-ve-pozisyonlarina-yerlestirme-sonuclarina-iliskin-sayisal-bilgiler",
+      "kaynakPdf": "https://dokuman.osym.gov.tr/pdfdokuman/2023/KPSS/TERCIH1/minmaxlsns26072023dl.pdf https://dokuman.osym.gov.tr/pdfdokuman/2023/KPSS/TERCIH1/minmaxonl26072023donl.pdf https://dokuman.osym.gov.tr/pdfdokuman/2023/KPSS/TERCIH1/minmaxort26072023do.pdf",
+      "unvanlar": [
+        {
+          "unvan": "MÜHENDİS",
+          "duzey": "Lisans",
+          "kontenjan": 439,
+          "enKucuk": 67.37309,
+          "enBuyuk": 96.2616
+        },
+        {
+          "unvan": "MEMUR",
+          "duzey": "Lisans",
+          "kontenjan": 283,
+          "enKucuk": 61.16105,
+          "enBuyuk": 95.42916
+        },
+        {
+          "unvan": "TEKNİKER",
+          "duzey": "Ön lisans",
+          "kontenjan": 123,
+          "enKucuk": 67.79235,
+          "enBuyuk": 98.94782
+        },
+        {
+          "unvan": "MEMUR",
+          "duzey": "Ön lisans",
+          "kontenjan": 103,
+          "enKucuk": 74.14926,
+          "enBuyuk": 95.66917
+        },
+        {
+          "unvan": "KORUMA VE GÜVENLİK GÖREVLİSİ",
+          "duzey": "Ön lisans",
+          "kontenjan": 90,
+          "enKucuk": 70.23714,
+          "enBuyuk": 85.23921
+        },
+        {
+          "unvan": "TEKNİSYEN",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 77,
+          "enKucuk": 77.19233,
+          "enBuyuk": 94.69908
+        },
+        {
+          "unvan": "ARFF MEMURU",
+          "duzey": "Ön lisans",
+          "kontenjan": 75,
+          "enKucuk": 82.27491,
+          "enBuyuk": 97.43478
+        },
+        {
+          "unvan": "BİLGİSAYAR İŞLETMENİ",
+          "duzey": "Lisans",
+          "kontenjan": 66,
+          "enKucuk": 72.53985,
+          "enBuyuk": 91.31988
+        },
+        {
+          "unvan": "HİZMETLİ",
+          "duzey": "Ön lisans",
+          "kontenjan": 65,
+          "enKucuk": 85.17722,
+          "enBuyuk": 92.85327
+        },
+        {
+          "unvan": "ŞOFÖR",
+          "duzey": "Ön lisans",
+          "kontenjan": 64,
+          "enKucuk": 71.48468,
+          "enBuyuk": 87.76018
+        },
+        {
+          "unvan": "AVUKAT",
+          "duzey": "Lisans",
+          "kontenjan": 35,
+          "enKucuk": 90.04364,
+          "enBuyuk": 99.09332
+        },
+        {
+          "unvan": "VERİ HAZIRLAMA VE KONTROL İŞLETMENİ",
+          "duzey": "Ön lisans",
+          "kontenjan": 35,
+          "enKucuk": 76.97497,
+          "enBuyuk": 95.92006
+        },
+        {
+          "unvan": "ANBAR MEMURU",
+          "duzey": "Ön lisans",
+          "kontenjan": 34,
+          "enKucuk": 76.76333,
+          "enBuyuk": 84.97204
+        },
+        {
+          "unvan": "APRON MEMURU",
+          "duzey": "Lisans",
+          "kontenjan": 30,
+          "enKucuk": 84.51095,
+          "enBuyuk": 94.00443
+        },
+        {
+          "unvan": "İŞ MAKİNASI SÜRÜCÜSÜ",
+          "duzey": "Ön lisans",
+          "kontenjan": 30,
+          "enKucuk": 68.65709,
+          "enBuyuk": 79.99459
+        },
+        {
+          "unvan": "BİLGİSAYAR İŞLETMENİ",
+          "duzey": "Ön lisans",
+          "kontenjan": 29,
+          "enKucuk": 77.06139,
+          "enBuyuk": 88.33689
+        },
+        {
+          "unvan": "VERİ HAZIRLAMA VE KONTROL İŞLETMENİ",
+          "duzey": "Lisans",
+          "kontenjan": 26,
+          "enKucuk": 75.49182,
+          "enBuyuk": 93.21437
+        },
+        {
+          "unvan": "MUHASEBECİ",
+          "duzey": "Ön lisans",
+          "kontenjan": 24,
+          "enKucuk": 77.30246,
+          "enBuyuk": 84.63496
+        },
+        {
+          "unvan": "HASTABAKICI",
+          "duzey": "Ön lisans",
+          "kontenjan": 20,
+          "enKucuk": 72.66377,
+          "enBuyuk": 77.72575
+        },
+        {
+          "unvan": "HAZİNE AVUKATI",
+          "duzey": "Lisans",
+          "kontenjan": 20,
+          "enKucuk": 90.75716,
+          "enBuyuk": 96.36639
+        },
+        {
+          "unvan": "STAJYER HAVACILIK BİLGİ YÖNETİMİ UZMANI",
+          "duzey": "Lisans",
+          "kontenjan": 20,
+          "enKucuk": 95.78592,
+          "enBuyuk": 100
+        },
+        {
+          "unvan": "MİMAR",
+          "duzey": "Lisans",
+          "kontenjan": 10,
+          "enKucuk": 92.76465,
+          "enBuyuk": 96.33814
+        },
+        {
+          "unvan": "MERKEZİ SATINALMA UZMAN YRD.",
+          "duzey": "Lisans",
+          "kontenjan": 8,
+          "enKucuk": 76.95036,
+          "enBuyuk": 87.98194
+        },
+        {
+          "unvan": "ŞOFÖR",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 8,
+          "enKucuk": 83.29729,
+          "enBuyuk": 97.81166
+        },
+        {
+          "unvan": "AŞÇI",
+          "duzey": "Ön lisans",
+          "kontenjan": 7,
+          "enKucuk": 77.48802,
+          "enBuyuk": 81.43771
+        },
+        {
+          "unvan": "HEMŞİRE",
+          "duzey": "Lisans",
+          "kontenjan": 7,
+          "enKucuk": 77.60737,
+          "enBuyuk": 86.43369
+        },
+        {
+          "unvan": "KİMYAGER",
+          "duzey": "Lisans",
+          "kontenjan": 7,
+          "enKucuk": 79.83532,
+          "enBuyuk": 86.48199
+        },
+        {
+          "unvan": "SAĞLIK TEKNİKERİ",
+          "duzey": "Ön lisans",
+          "kontenjan": 7,
+          "enKucuk": 78.30079,
+          "enBuyuk": 88.34002
+        },
+        {
+          "unvan": "EKSPER",
+          "duzey": "Ön lisans",
+          "kontenjan": 5,
+          "enKucuk": 75.41476,
+          "enBuyuk": 86.83512
+        },
+        {
+          "unvan": "PUANTÖR",
+          "duzey": "Lisans",
+          "kontenjan": 5,
+          "enKucuk": 83.45118,
+          "enBuyuk": 85.07367
+        },
+        {
+          "unvan": "KONDOKTÖR",
+          "duzey": "Ön lisans",
+          "kontenjan": 4,
+          "enKucuk": 73.78754,
+          "enBuyuk": 75.22753
+        },
+        {
+          "unvan": "KÜTÜPHANECİ",
+          "duzey": "Lisans",
+          "kontenjan": 4,
+          "enKucuk": 78.21283,
+          "enBuyuk": 83.20513
+        },
+        {
+          "unvan": "MÜTERCİM",
+          "duzey": "Lisans",
+          "kontenjan": 4,
+          "enKucuk": 73.0474,
+          "enBuyuk": 81.74261
+        },
+        {
+          "unvan": "PSİKOLOG",
+          "duzey": "Lisans",
+          "kontenjan": 4,
+          "enKucuk": 85.6341,
+          "enBuyuk": 91.37179
+        },
+        {
+          "unvan": "SAĞLIK MEMURU",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 4,
+          "enKucuk": 80.15572,
+          "enBuyuk": 83.17712
+        },
+        {
+          "unvan": "VETERİNER HEKİM",
+          "duzey": "Lisans",
+          "kontenjan": 4,
+          "enKucuk": 84.82171,
+          "enBuyuk": 89.17342
+        },
+        {
+          "unvan": "ŞEHİR PLANCISI",
+          "duzey": "Lisans",
+          "kontenjan": 4,
+          "enKucuk": 87.08708,
+          "enBuyuk": 88.65766
+        },
+        {
+          "unvan": "KÖPRÜ OPERATÖRÜ",
+          "duzey": "Ön lisans",
+          "kontenjan": 3,
+          "enKucuk": 80.12337,
+          "enBuyuk": 83.88062
+        },
+        {
+          "unvan": "MUHASEBECİ",
+          "duzey": "Lisans",
+          "kontenjan": 3,
+          "enKucuk": 84.25766,
+          "enBuyuk": 87.12125
+        },
+        {
+          "unvan": "UZMAN",
+          "duzey": "Lisans",
+          "kontenjan": 3,
+          "enKucuk": 77.91716,
+          "enBuyuk": 82.74588
+        },
+        {
+          "unvan": "İSTATİSTİKÇİ",
+          "duzey": "Lisans",
+          "kontenjan": 3,
+          "enKucuk": 86.3982,
+          "enBuyuk": 90.21544
+        },
+        {
+          "unvan": "PEYZAJ MİMARI",
+          "duzey": "Lisans",
+          "kontenjan": 2,
+          "enKucuk": 84.47908,
+          "enBuyuk": 84.98892
+        },
+        {
+          "unvan": "PROGRAMCI",
+          "duzey": "Lisans",
+          "kontenjan": 2,
+          "enKucuk": 82.29254,
+          "enBuyuk": 82.41375
+        },
+        {
+          "unvan": "PROGRAMCI",
+          "duzey": "Ön lisans",
+          "kontenjan": 2,
+          "enKucuk": 90.1887,
+          "enBuyuk": 91.08287
+        },
+        {
+          "unvan": "SAĞLIK MEMURU",
+          "duzey": "Ön lisans",
+          "kontenjan": 2,
+          "enKucuk": 83.9589,
+          "enBuyuk": 90.58611
+        },
+        {
+          "unvan": "SEKRETER",
+          "duzey": "Ön lisans",
+          "kontenjan": 2,
+          "enKucuk": 82.89189,
+          "enBuyuk": 85.96724
+        },
+        {
+          "unvan": "TERCÜMAN",
+          "duzey": "Lisans",
+          "kontenjan": 2,
+          "enKucuk": 71.50737,
+          "enBuyuk": 73.94225
+        },
+        {
+          "unvan": "İTFAİYECİ",
+          "duzey": "Ön lisans",
+          "kontenjan": 2,
+          "enKucuk": 81.97017,
+          "enBuyuk": 84.03863
+        },
+        {
+          "unvan": "AMBAR MEMURU",
+          "duzey": "Lisans",
+          "kontenjan": 1,
+          "enKucuk": 80.78075,
+          "enBuyuk": 80.78075
+        },
+        {
+          "unvan": "DAVA TAKİP MEMURU",
+          "duzey": "Ön lisans",
+          "kontenjan": 1,
+          "enKucuk": 87.48008,
+          "enBuyuk": 87.48008
+        },
+        {
+          "unvan": "GRAFİKER",
+          "duzey": "Lisans",
+          "kontenjan": 1,
+          "enKucuk": 70.62893,
+          "enBuyuk": 70.62893
+        },
+        {
+          "unvan": "MEMUR",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 1,
+          "enKucuk": 93.48057,
+          "enBuyuk": 93.48057
+        },
+        {
+          "unvan": "PERFÜZYONİST",
+          "duzey": "Lisans",
+          "kontenjan": 1,
+          "enKucuk": 73.89625,
+          "enBuyuk": 73.89625
+        },
+        {
+          "unvan": "SAĞLIK FİZİKÇİSİ",
+          "duzey": "Lisans",
+          "kontenjan": 1,
+          "enKucuk": 69.51629,
+          "enBuyuk": 69.51629
+        },
+        {
+          "unvan": "TAHSİLDAR",
+          "duzey": "Lisans",
+          "kontenjan": 1,
+          "enKucuk": 81.54256,
+          "enBuyuk": 81.54256
+        },
+        {
+          "unvan": "TEKNİK ÖĞRETMEN",
+          "duzey": "Lisans",
+          "kontenjan": 1,
+          "enKucuk": 82.18545,
+          "enBuyuk": 82.18545
+        },
+        {
+          "unvan": "VETERİNER",
+          "duzey": "Lisans",
+          "kontenjan": 1,
+          "enKucuk": 92.47852,
+          "enBuyuk": 92.47852
+        },
+        {
+          "unvan": "VETERİNER SAĞLIK TEKNİKERİ",
+          "duzey": "Ön lisans",
+          "kontenjan": 1,
+          "enKucuk": 87.87269,
+          "enBuyuk": 87.87269
+        },
+        {
+          "unvan": "VEZNEDAR",
+          "duzey": "Lisans",
+          "kontenjan": 1,
+          "enKucuk": 82.33853,
+          "enBuyuk": 82.33853
+        },
+        {
+          "unvan": "ÖĞRETMEN",
+          "duzey": "Lisans",
+          "kontenjan": 1,
+          "enKucuk": 80.59483,
+          "enBuyuk": 80.59483
+        }
+      ],
+      "ozet": {
+        "tercihYapan": 134800,
+        "kodSayisi": 1036,
+        "kontenjan": 1818,
+        "yerlesen": 1815
+      }
+    },
+    {
+      "donem": "2023-2",
+      "osymDonem": "KPSS-2023/2",
+      "sonucTarihi": "2024-01-08",
+      "kaynakUrl": "https://www.osym.gov.tr/kpss20232-bazi-kamu-kurum-ve-kuruluslarin-kadro-ve-pozisyonlarina-yerlestirme-sonuclarina-iliskin-sayisal-bilgiler",
+      "kaynakPdf": "https://dokuman.osym.gov.tr/pdfdokuman/2023/KPSS/TERCIH2/minmaxlsns08012024.pdf https://dokuman.osym.gov.tr/pdfdokuman/2023/KPSS/TERCIH2/minmaxonl08012024.pdf https://dokuman.osym.gov.tr/pdfdokuman/2023/KPSS/TERCIH2/minmaxort08012024.pdf",
+      "unvanlar": [
+        {
+          "unvan": "MEMUR",
+          "duzey": "Lisans",
+          "kontenjan": 1729,
+          "enKucuk": 65.23979,
+          "enBuyuk": 96.80561
+        },
+        {
+          "unvan": "MÜHENDİS",
+          "duzey": "Lisans",
+          "kontenjan": 299,
+          "enKucuk": 68.75183,
+          "enBuyuk": 97.8335
+        },
+        {
+          "unvan": "MEMUR (HAT BAKIM ONARIM MEMURU)",
+          "duzey": "Ön lisans",
+          "kontenjan": 241,
+          "enKucuk": 74.39493,
+          "enBuyuk": 88.04217
+        },
+        {
+          "unvan": "MEMUR",
+          "duzey": "Ön lisans",
+          "kontenjan": 194,
+          "enKucuk": 73.83659,
+          "enBuyuk": 97.29472
+        },
+        {
+          "unvan": "TEKNİKER",
+          "duzey": "Ön lisans",
+          "kontenjan": 184,
+          "enKucuk": 64.4323,
+          "enBuyuk": 97.21332
+        },
+        {
+          "unvan": "TEKNİSYEN",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 118,
+          "enKucuk": 73.09749,
+          "enBuyuk": 93.04953
+        },
+        {
+          "unvan": "BİLGİSAYAR İŞLETMENİ",
+          "duzey": "Lisans",
+          "kontenjan": 117,
+          "enKucuk": 64.23882,
+          "enBuyuk": 90.1389
+        },
+        {
+          "unvan": "SÜRVEYAN",
+          "duzey": "Lisans",
+          "kontenjan": 95,
+          "enKucuk": 72.65285,
+          "enBuyuk": 85.43043
+        },
+        {
+          "unvan": "AVUKAT",
+          "duzey": "Lisans",
+          "kontenjan": 72,
+          "enKucuk": 89.69147,
+          "enBuyuk": 96.12264
+        },
+        {
+          "unvan": "ARFF MEMURU",
+          "duzey": "Ön lisans",
+          "kontenjan": 65,
+          "enKucuk": 80.86769,
+          "enBuyuk": 92.10562
+        },
+        {
+          "unvan": "İŞ MAKİNASI SÜRÜCÜSÜ",
+          "duzey": "Ön lisans",
+          "kontenjan": 46,
+          "enKucuk": 72.63121,
+          "enBuyuk": 83.85787
+        },
+        {
+          "unvan": "BİLGİSAYAR İŞLETMENİ",
+          "duzey": "Ön lisans",
+          "kontenjan": 40,
+          "enKucuk": 75.66565,
+          "enBuyuk": 92.97538
+        },
+        {
+          "unvan": "VERİ HAZIRLAMA VE KONTROL İŞLETMENİ",
+          "duzey": "Lisans",
+          "kontenjan": 38,
+          "enKucuk": 75.29503,
+          "enBuyuk": 89.77985
+        },
+        {
+          "unvan": "DENİZCİLİK SÖRVEY MÜHENDİSİ",
+          "duzey": "Lisans",
+          "kontenjan": 37,
+          "enKucuk": 59.94952,
+          "enBuyuk": 86.80687
+        },
+        {
+          "unvan": "APRON MEMURU",
+          "duzey": "Lisans",
+          "kontenjan": 35,
+          "enKucuk": 83.7879,
+          "enBuyuk": 90.8902
+        },
+        {
+          "unvan": "MEMUR",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 34,
+          "enKucuk": 76.69913,
+          "enBuyuk": 84.23813
+        },
+        {
+          "unvan": "HAREKET MEMURU",
+          "duzey": "Lisans",
+          "kontenjan": 31,
+          "enKucuk": 77.30615,
+          "enBuyuk": 85.6801
+        },
+        {
+          "unvan": "ŞOFÖR",
+          "duzey": "Ön lisans",
+          "kontenjan": 28,
+          "enKucuk": 69.58237,
+          "enBuyuk": 85.28137
+        },
+        {
+          "unvan": "KORUMA VE GÜVENLİK GÖREVLİSİ",
+          "duzey": "Ön lisans",
+          "kontenjan": 25,
+          "enKucuk": 69.9779,
+          "enBuyuk": 80.1672
+        },
+        {
+          "unvan": "ANBAR MEMURU",
+          "duzey": "Ön lisans",
+          "kontenjan": 24,
+          "enKucuk": 76.23379,
+          "enBuyuk": 84.15593
+        },
+        {
+          "unvan": "MUHASEBECİ",
+          "duzey": "Ön lisans",
+          "kontenjan": 24,
+          "enKucuk": 75.66543,
+          "enBuyuk": 89.02088
+        },
+        {
+          "unvan": "STAJYER HAVACILIK BİLGİ YÖNETİMİ UZMANI",
+          "duzey": "Lisans",
+          "kontenjan": 20,
+          "enKucuk": 94.31881,
+          "enBuyuk": 95.667
+        },
+        {
+          "unvan": "VERİ HAZIRLAMA VE KONTROL İŞLETMENİ",
+          "duzey": "Ön lisans",
+          "kontenjan": 18,
+          "enKucuk": 77.24214,
+          "enBuyuk": 91.33355
+        },
+        {
+          "unvan": "KÜTÜPHANECİ",
+          "duzey": "Lisans",
+          "kontenjan": 16,
+          "enKucuk": 76.70926,
+          "enBuyuk": 80.14378
+        },
+        {
+          "unvan": "İTFAİYECİ",
+          "duzey": "Ön lisans",
+          "kontenjan": 16,
+          "enKucuk": 78.40661,
+          "enBuyuk": 82.53038
+        },
+        {
+          "unvan": "ARFF MEMURU",
+          "duzey": "Lisans",
+          "kontenjan": 15,
+          "enKucuk": 81.19993,
+          "enBuyuk": 86.84333
+        },
+        {
+          "unvan": "SAĞLIK TEKNİKERİ",
+          "duzey": "Ön lisans",
+          "kontenjan": 15,
+          "enKucuk": 78.5354,
+          "enBuyuk": 92.94449
+        },
+        {
+          "unvan": "HAZİNE AVUKATI",
+          "duzey": "Lisans",
+          "kontenjan": 13,
+          "enKucuk": 91.19637,
+          "enBuyuk": 94.92753
+        },
+        {
+          "unvan": "PSİKOLOG",
+          "duzey": "Lisans",
+          "kontenjan": 11,
+          "enKucuk": 84.20116,
+          "enBuyuk": 89.13466
+        },
+        {
+          "unvan": "TREN TEŞKİL MEMURU",
+          "duzey": "Lisans",
+          "kontenjan": 11,
+          "enKucuk": 76.64913,
+          "enBuyuk": 80.332
+        },
+        {
+          "unvan": "HİZMETLİ",
+          "duzey": "Ön lisans",
+          "kontenjan": 9,
+          "enKucuk": 85.43938,
+          "enBuyuk": 87.04843
+        },
+        {
+          "unvan": "MİMAR",
+          "duzey": "Lisans",
+          "kontenjan": 9,
+          "enKucuk": 92.01106,
+          "enBuyuk": 93.83492
+        },
+        {
+          "unvan": "AŞÇI",
+          "duzey": "Ön lisans",
+          "kontenjan": 7,
+          "enKucuk": 76.10042,
+          "enBuyuk": 79.99939
+        },
+        {
+          "unvan": "ŞEHİR PLANCISI",
+          "duzey": "Lisans",
+          "kontenjan": 7,
+          "enKucuk": 86.10157,
+          "enBuyuk": 94.20581
+        },
+        {
+          "unvan": "DİYETİSYEN",
+          "duzey": "Lisans",
+          "kontenjan": 6,
+          "enKucuk": 89.13925,
+          "enBuyuk": 90.83008
+        },
+        {
+          "unvan": "PUANTÖR",
+          "duzey": "Ön lisans",
+          "kontenjan": 6,
+          "enKucuk": 76.32521,
+          "enBuyuk": 79.94575
+        },
+        {
+          "unvan": "SAĞLIK MEMURU",
+          "duzey": "Ön lisans",
+          "kontenjan": 6,
+          "enKucuk": 86.36444,
+          "enBuyuk": 93.55688
+        },
+        {
+          "unvan": "SEKRETER",
+          "duzey": "Ön lisans",
+          "kontenjan": 5,
+          "enKucuk": 76.67044,
+          "enBuyuk": 80.54688
+        },
+        {
+          "unvan": "VETERİNER HEKİM",
+          "duzey": "Lisans",
+          "kontenjan": 5,
+          "enKucuk": 82.37958,
+          "enBuyuk": 88.23619
+        },
+        {
+          "unvan": "HEMŞİRE",
+          "duzey": "Lisans",
+          "kontenjan": 4,
+          "enKucuk": 79.15235,
+          "enBuyuk": 81.36714
+        },
+        {
+          "unvan": "PROGRAMCI",
+          "duzey": "Lisans",
+          "kontenjan": 4,
+          "enKucuk": 82.12895,
+          "enBuyuk": 89.45001
+        },
+        {
+          "unvan": "TAHSİLDAR",
+          "duzey": "Lisans",
+          "kontenjan": 4,
+          "enKucuk": 58.62137,
+          "enBuyuk": 62.79537
+        },
+        {
+          "unvan": "KALORİFERCİ",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 3,
+          "enKucuk": 86.13636,
+          "enBuyuk": 90.50475
+        },
+        {
+          "unvan": "SAĞLIK MEMURU",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 3,
+          "enKucuk": 81.34523,
+          "enBuyuk": 87.75274
+        },
+        {
+          "unvan": "SAĞLIK TEKNİSYENİ",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 3,
+          "enKucuk": 72.63746,
+          "enBuyuk": 75.35628
+        },
+        {
+          "unvan": "SOSYAL ÇALIŞMACI",
+          "duzey": "Lisans",
+          "kontenjan": 3,
+          "enKucuk": 85.37393,
+          "enBuyuk": 87.23425
+        },
+        {
+          "unvan": "ÖĞRETMEN",
+          "duzey": "Lisans",
+          "kontenjan": 3,
+          "enKucuk": 79.9319,
+          "enBuyuk": 81.98178
+        },
+        {
+          "unvan": "İSTATİSTİKÇİ",
+          "duzey": "Lisans",
+          "kontenjan": 3,
+          "enKucuk": 82.39141,
+          "enBuyuk": 85.32563
+        },
+        {
+          "unvan": "ŞOFÖR",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 3,
+          "enKucuk": 82.7917,
+          "enBuyuk": 89.63853
+        },
+        {
+          "unvan": "DAĞITICI",
+          "duzey": "Ön lisans",
+          "kontenjan": 2,
+          "enKucuk": 88.48843,
+          "enBuyuk": 90.63328
+        },
+        {
+          "unvan": "ENFORMASYON MEMURU",
+          "duzey": "Lisans",
+          "kontenjan": 2,
+          "enKucuk": 77.70069,
+          "enBuyuk": 80.86189
+        },
+        {
+          "unvan": "EĞİTMEN",
+          "duzey": "Lisans",
+          "kontenjan": 2,
+          "enKucuk": 75.73654,
+          "enBuyuk": 84.37525
+        },
+        {
+          "unvan": "KÖPRÜ OPERATÖRÜ",
+          "duzey": "Ön lisans",
+          "kontenjan": 2,
+          "enKucuk": 77.34483,
+          "enBuyuk": 78.48802
+        },
+        {
+          "unvan": "KİMYAGER",
+          "duzey": "Lisans",
+          "kontenjan": 2,
+          "enKucuk": 84.83583,
+          "enBuyuk": 86.0569
+        },
+        {
+          "unvan": "MUHASEBECİ",
+          "duzey": "Lisans",
+          "kontenjan": 2,
+          "enKucuk": 77.55811,
+          "enBuyuk": 82.05832
+        },
+        {
+          "unvan": "PUANTÖR",
+          "duzey": "Lisans",
+          "kontenjan": 2,
+          "enKucuk": 81.96995,
+          "enBuyuk": 82.12895
+        },
+        {
+          "unvan": "SANTRAL MEMURU",
+          "duzey": "Lisans",
+          "kontenjan": 2,
+          "enKucuk": 80.45816,
+          "enBuyuk": 80.73476
+        },
+        {
+          "unvan": "SEKRETER",
+          "duzey": "Lisans",
+          "kontenjan": 2,
+          "enKucuk": 73.76912,
+          "enBuyuk": 90.45919
+        },
+        {
+          "unvan": "VERİ HAZ.VE KONT. İŞLETMENİ",
+          "duzey": "Lisans",
+          "kontenjan": 2,
+          "enKucuk": 80.20029,
+          "enBuyuk": 80.91839
+        },
+        {
+          "unvan": "VEZNEDAR",
+          "duzey": "Lisans",
+          "kontenjan": 2,
+          "enKucuk": 77.67473,
+          "enBuyuk": 80.09416
+        },
+        {
+          "unvan": "ÇÖZÜMLEYİCİ",
+          "duzey": "Lisans",
+          "kontenjan": 2,
+          "enKucuk": 74.10813,
+          "enBuyuk": 84.87688
+        },
+        {
+          "unvan": "AMBAR MEMURU",
+          "duzey": "Lisans",
+          "kontenjan": 1,
+          "enKucuk": 80.59712,
+          "enBuyuk": 80.59712
+        },
+        {
+          "unvan": "ANTRENÖR",
+          "duzey": "Lisans",
+          "kontenjan": 1,
+          "enKucuk": 80.56296,
+          "enBuyuk": 80.56296
+        },
+        {
+          "unvan": "AŞÇI",
+          "duzey": "Lisans",
+          "kontenjan": 1,
+          "enKucuk": 73.3782,
+          "enBuyuk": 73.3782
+        },
+        {
+          "unvan": "AŞÇI",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 1,
+          "enKucuk": 76.27224,
+          "enBuyuk": 76.27224
+        },
+        {
+          "unvan": "DİL VE KONUŞMA TERAPİSTİ",
+          "duzey": "Lisans",
+          "kontenjan": 1,
+          "enKucuk": 81.92033,
+          "enBuyuk": 81.92033
+        },
+        {
+          "unvan": "KONDOKTÖR",
+          "duzey": "Ön lisans",
+          "kontenjan": 1,
+          "enKucuk": 79.03696,
+          "enBuyuk": 79.03696
+        },
+        {
+          "unvan": "LABORANT",
+          "duzey": "Ön lisans",
+          "kontenjan": 1,
+          "enKucuk": 82.3417,
+          "enBuyuk": 82.3417
+        },
+        {
+          "unvan": "MÜZE ARAŞTIRMACISI",
+          "duzey": "Lisans",
+          "kontenjan": 1,
+          "enKucuk": 81.49789,
+          "enBuyuk": 81.49789
+        },
+        {
+          "unvan": "PROGRAMCI",
+          "duzey": "Ön lisans",
+          "kontenjan": 1,
+          "enKucuk": 88.96703,
+          "enBuyuk": 88.96703
+        },
+        {
+          "unvan": "SANAT TARİHÇİSİ",
+          "duzey": "Lisans",
+          "kontenjan": 1,
+          "enKucuk": 81.78173,
+          "enBuyuk": 81.78173
+        },
+        {
+          "unvan": "SANTRAL MEMURU",
+          "duzey": "Ön lisans",
+          "kontenjan": 1,
+          "enKucuk": 79.97518,
+          "enBuyuk": 79.97518
+        },
+        {
+          "unvan": "SAĞLIK FİZİKÇİSİ",
+          "duzey": "Lisans",
+          "kontenjan": 1,
+          "enKucuk": 71.36575,
+          "enBuyuk": 71.36575
+        },
+        {
+          "unvan": "VETERİNER SAĞLIK TEKNİKERİ",
+          "duzey": "Ön lisans",
+          "kontenjan": 1,
+          "enKucuk": 84.43625,
+          "enBuyuk": 84.43625
+        },
+        {
+          "unvan": "ÇOCUK GELİŞİMCİSİ",
+          "duzey": "Lisans",
+          "kontenjan": 1,
+          "enKucuk": 83.3523,
+          "enBuyuk": 83.3523
+        }
+      ],
+      "ozet": {
+        "tercihYapan": 161701,
+        "kodSayisi": 1487,
+        "kontenjan": 3742,
+        "yerlesen": 3721
+      }
+    },
+    {
+      "donem": "2024-1",
+      "osymDonem": "KPSS-2024/1",
+      "sonucTarihi": "2024-07-29",
+      "kaynakUrl": "https://kadroatlasi.com.tr/yerlestirme/kpss-2024-1",
+      "kaynakPdf": "https://dokuman.osym.gov.tr/pdfdokuman/2024/KPSS/TERCIH1/minmaxort29072024.pdf https://dokuman.osym.gov.tr/pdfdokuman/2024/KPSS/TERCIH1/minmaxonl29072024.pdf https://dokuman.osym.gov.tr/pdfdokuman/2024/KPSS/TERCIH1/minmaxlisans29072024.pdf",
+      "unvanlar": [
+        {
+          "unvan": "Mühendis",
+          "duzey": "Lisans",
+          "kontenjan": 340,
+          "enKucuk": 68.68023,
+          "enBuyuk": 95.73763
+        },
+        {
+          "unvan": "Memur",
+          "duzey": "Lisans",
+          "kontenjan": 264,
+          "enKucuk": 67.676,
+          "enBuyuk": 91.07154
+        },
+        {
+          "unvan": "Hat Bakım Onarım Memuru",
+          "duzey": "Ön lisans",
+          "kontenjan": 238,
+          "enKucuk": 73.18182,
+          "enBuyuk": 87.8155
+        },
+        {
+          "unvan": "İcra Memuru",
+          "duzey": "Lisans",
+          "kontenjan": 180,
+          "enKucuk": 83.79019,
+          "enBuyuk": 91.9286
+        },
+        {
+          "unvan": "Tekniker",
+          "duzey": "Ön lisans",
+          "kontenjan": 104,
+          "enKucuk": 59.66503,
+          "enBuyuk": 99.28178
+        },
+        {
+          "unvan": "Teknisyen",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 84,
+          "enKucuk": 71.19097,
+          "enBuyuk": 87.66154
+        },
+        {
+          "unvan": "Memur",
+          "duzey": "Ön lisans",
+          "kontenjan": 71,
+          "enKucuk": 72.9683,
+          "enBuyuk": 94.51785
+        },
+        {
+          "unvan": "Hareket Memuru",
+          "duzey": "Lisans",
+          "kontenjan": 71,
+          "enKucuk": 74.2116,
+          "enBuyuk": 86.77633
+        },
+        {
+          "unvan": "Bilgisayar İşletmeni",
+          "duzey": "Lisans",
+          "kontenjan": 40,
+          "enKucuk": 70.84214,
+          "enBuyuk": 87.71222
+        },
+        {
+          "unvan": "Veri Hazırlama ve Kontrol İşletmeni",
+          "duzey": "Ön lisans",
+          "kontenjan": 36,
+          "enKucuk": 77.30392,
+          "enBuyuk": 89.98018
+        },
+        {
+          "unvan": "Hastabakıcı",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 25,
+          "enKucuk": 60.83368,
+          "enBuyuk": 74.1917
+        },
+        {
+          "unvan": "Sağlık Memuru",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 25,
+          "enKucuk": 77.76844,
+          "enBuyuk": 82.10366
+        },
+        {
+          "unvan": "Avukat",
+          "duzey": "Lisans",
+          "kontenjan": 25,
+          "enKucuk": 90.73941,
+          "enBuyuk": 97.06578
+        },
+        {
+          "unvan": "İş Makinası Sürücüsü",
+          "duzey": "Ön lisans",
+          "kontenjan": 21,
+          "enKucuk": 73.97978,
+          "enBuyuk": 81.22586
+        },
+        {
+          "unvan": "İcra Memuru",
+          "duzey": "Ön lisans",
+          "kontenjan": 20,
+          "enKucuk": 84.52245,
+          "enBuyuk": 90.63161
+        },
+        {
+          "unvan": "Apron Memuru",
+          "duzey": "Lisans",
+          "kontenjan": 20,
+          "enKucuk": 83.55827,
+          "enBuyuk": 90.47923
+        },
+        {
+          "unvan": "Anbar Memuru",
+          "duzey": "Lisans",
+          "kontenjan": 19,
+          "enKucuk": 67.55708,
+          "enBuyuk": 79.53868
+        },
+        {
+          "unvan": "Hizmetli",
+          "duzey": "Ön lisans",
+          "kontenjan": 18,
+          "enKucuk": 84.2845,
+          "enBuyuk": 90.14966
+        },
+        {
+          "unvan": "Eksper",
+          "duzey": "Ön lisans",
+          "kontenjan": 16,
+          "enKucuk": 72.75331,
+          "enBuyuk": 80.20478
+        },
+        {
+          "unvan": "Muhasebeci",
+          "duzey": "Ön lisans",
+          "kontenjan": 16,
+          "enKucuk": 75.38533,
+          "enBuyuk": 81.00607
+        },
+        {
+          "unvan": "Merkezi Satınalma Uzman Yrd.",
+          "duzey": "Lisans",
+          "kontenjan": 16,
+          "enKucuk": 78.2575,
+          "enBuyuk": 88.12319
+        },
+        {
+          "unvan": "Vagon Teknisyeni",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 14,
+          "enKucuk": 78.22017,
+          "enBuyuk": 81.38252
+        },
+        {
+          "unvan": "Kondoktör",
+          "duzey": "Ön lisans",
+          "kontenjan": 13,
+          "enKucuk": 72.67692,
+          "enBuyuk": 74.43918
+        },
+        {
+          "unvan": "Şoför",
+          "duzey": "Ön lisans",
+          "kontenjan": 9,
+          "enKucuk": 74.83492,
+          "enBuyuk": 88.48676
+        },
+        {
+          "unvan": "Veteriner",
+          "duzey": "Lisans",
+          "kontenjan": 9,
+          "enKucuk": 78.109,
+          "enBuyuk": 85.96031
+        },
+        {
+          "unvan": "Sürveyan",
+          "duzey": "Lisans",
+          "kontenjan": 9,
+          "enKucuk": 64.96779,
+          "enBuyuk": 77.70757
+        },
+        {
+          "unvan": "Bilgisayar İşletmeni",
+          "duzey": "Ön lisans",
+          "kontenjan": 8,
+          "enKucuk": 76.18683,
+          "enBuyuk": 88.95096
+        },
+        {
+          "unvan": "Koruma ve Güvenlik Görevlisi",
+          "duzey": "Ön lisans",
+          "kontenjan": 8,
+          "enKucuk": 71.20291,
+          "enBuyuk": 77.77147
+        },
+        {
+          "unvan": "İtfaiyeci",
+          "duzey": "Ön lisans",
+          "kontenjan": 8,
+          "enKucuk": 79.07119,
+          "enBuyuk": 82.75852
+        },
+        {
+          "unvan": "Veri Hazırlama ve Kontrol İşletmeni",
+          "duzey": "Lisans",
+          "kontenjan": 8,
+          "enKucuk": 76.23455,
+          "enBuyuk": 92.48673
+        },
+        {
+          "unvan": "İstatistikçi",
+          "duzey": "Lisans",
+          "kontenjan": 8,
+          "enKucuk": 74.58972,
+          "enBuyuk": 82.28662
+        },
+        {
+          "unvan": "Enformasyon Memuru",
+          "duzey": "Lisans",
+          "kontenjan": 7,
+          "enKucuk": 78.00916,
+          "enBuyuk": 80.77255
+        },
+        {
+          "unvan": "Anbar Memuru",
+          "duzey": "Ön lisans",
+          "kontenjan": 6,
+          "enKucuk": 76.89524,
+          "enBuyuk": 81.32041
+        },
+        {
+          "unvan": "Köprü Operatörü",
+          "duzey": "Ön lisans",
+          "kontenjan": 5,
+          "enKucuk": 75.81029,
+          "enBuyuk": 78.68526
+        },
+        {
+          "unvan": "Memur",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 4,
+          "enKucuk": 80.90172,
+          "enBuyuk": 85.05465
+        },
+        {
+          "unvan": "Sağlık Teknikeri",
+          "duzey": "Ön lisans",
+          "kontenjan": 4,
+          "enKucuk": 81.96057,
+          "enBuyuk": 92.40702
+        },
+        {
+          "unvan": "Puantör",
+          "duzey": "Ön lisans",
+          "kontenjan": 4,
+          "enKucuk": 74.13298,
+          "enBuyuk": 84.28617
+        },
+        {
+          "unvan": "Satınalma Memuru",
+          "duzey": "Ön lisans",
+          "kontenjan": 4,
+          "enKucuk": 76.62327,
+          "enBuyuk": 80.17869
+        },
+        {
+          "unvan": "Aşçı",
+          "duzey": "Ön lisans",
+          "kontenjan": 3,
+          "enKucuk": 83.20477,
+          "enBuyuk": 84.57463
+        },
+        {
+          "unvan": "Sağlık Memuru",
+          "duzey": "Ön lisans",
+          "kontenjan": 3,
+          "enKucuk": 87.07453,
+          "enBuyuk": 89.5356
+        },
+        {
+          "unvan": "Psikolog",
+          "duzey": "Lisans",
+          "kontenjan": 3,
+          "enKucuk": 85.88606,
+          "enBuyuk": 88.39749
+        },
+        {
+          "unvan": "Mimar",
+          "duzey": "Lisans",
+          "kontenjan": 3,
+          "enKucuk": 91.93681,
+          "enBuyuk": 93.15196
+        },
+        {
+          "unvan": "Veteriner Hekim",
+          "duzey": "Lisans",
+          "kontenjan": 3,
+          "enKucuk": 82.06653,
+          "enBuyuk": 86.23232
+        },
+        {
+          "unvan": "Sosyal Çalışmacı",
+          "duzey": "Lisans",
+          "kontenjan": 3,
+          "enKucuk": 85.2468,
+          "enBuyuk": 88.57061
+        },
+        {
+          "unvan": "Aktüer",
+          "duzey": "Lisans",
+          "kontenjan": 3,
+          "enKucuk": 76.11201,
+          "enBuyuk": 81.92624
+        },
+        {
+          "unvan": "Hizmetli",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 2,
+          "enKucuk": 77.49074,
+          "enBuyuk": 78.83357
+        },
+        {
+          "unvan": "Grafiker",
+          "duzey": "Lisans",
+          "kontenjan": 2,
+          "enKucuk": 69.86121,
+          "enBuyuk": 70.2426
+        },
+        {
+          "unvan": "Diyetisyen",
+          "duzey": "Lisans",
+          "kontenjan": 2,
+          "enKucuk": 88.87316,
+          "enBuyuk": 89.77622
+        },
+        {
+          "unvan": "Çözümleyici",
+          "duzey": "Lisans",
+          "kontenjan": 2,
+          "enKucuk": 80.78534,
+          "enBuyuk": 81.6342
+        },
+        {
+          "unvan": "Kimyager",
+          "duzey": "Lisans",
+          "kontenjan": 2,
+          "enKucuk": 86.79866,
+          "enBuyuk": 91.46246
+        },
+        {
+          "unvan": "Kütüphaneci",
+          "duzey": "Lisans",
+          "kontenjan": 2,
+          "enKucuk": 79.19014,
+          "enBuyuk": 79.37015
+        },
+        {
+          "unvan": "Şoför",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 1,
+          "enKucuk": 93.72095,
+          "enBuyuk": 93.72095
+        },
+        {
+          "unvan": "Perfüzyonist",
+          "duzey": "Lisans",
+          "kontenjan": 1,
+          "enKucuk": 73.36769,
+          "enBuyuk": 73.36769
+        },
+        {
+          "unvan": "Mütercim",
+          "duzey": "Lisans",
+          "kontenjan": 1,
+          "enKucuk": 86.19453,
+          "enBuyuk": 86.19453
+        },
+        {
+          "unvan": "Çocuk Gelişimcisi",
+          "duzey": "Lisans",
+          "kontenjan": 1,
+          "enKucuk": 88.08902,
+          "enBuyuk": 88.08902
+        },
+        {
+          "unvan": "Puantör",
+          "duzey": "Lisans",
+          "kontenjan": 1,
+          "enKucuk": 84.59667,
+          "enBuyuk": 84.59667
+        },
+        {
+          "unvan": "Sağlık Memuru",
+          "duzey": "Lisans",
+          "kontenjan": 1,
+          "enKucuk": 87.90998,
+          "enBuyuk": 87.90998
+        }
+      ],
+      "ozet": {
+        "tercihYapan": 98526,
+        "kodSayisi": 919,
+        "kontenjan": 1816,
+        "yerlesen": 1816
+      }
+    },
+    {
+      "donem": "2024-2",
+      "osymDonem": "KPSS-2024/2",
+      "sonucTarihi": "2025-01-03",
+      "kaynakUrl": "https://kadroatlasi.com.tr/yerlestirme/kpss-2024-2",
+      "kaynakPdf": "https://dokuman.osym.gov.tr/pdfdokuman/2024/KPSS/TERCIH2/minmaxort03012025.pdf https://dokuman.osym.gov.tr/pdfdokuman/2024/KPSS/TERCIH2/minmaxonl03012025.pdf https://dokuman.osym.gov.tr/pdfdokuman/2024/KPSS/TERCIH2/minmaxlisans03012025.pdf",
+      "unvanlar": [
+        {
+          "unvan": "Memur",
+          "duzey": "Lisans",
+          "kontenjan": 260,
+          "enKucuk": 75.64106,
+          "enBuyuk": 94.48456
+        },
+        {
+          "unvan": "Hat Bakım Onarım Memuru",
+          "duzey": "Ön lisans",
+          "kontenjan": 247,
+          "enKucuk": 73.243,
+          "enBuyuk": 90.62689
+        },
+        {
+          "unvan": "Mühendis",
+          "duzey": "Lisans",
+          "kontenjan": 221,
+          "enKucuk": 74.06528,
+          "enBuyuk": 97.23002
+        },
+        {
+          "unvan": "Sürveyan",
+          "duzey": "Lisans",
+          "kontenjan": 177,
+          "enKucuk": 63.02305,
+          "enBuyuk": 88.25671
+        },
+        {
+          "unvan": "Tekniker",
+          "duzey": "Ön lisans",
+          "kontenjan": 99,
+          "enKucuk": 76.47714,
+          "enBuyuk": 97.18561
+        },
+        {
+          "unvan": "Hareket Memuru",
+          "duzey": "Lisans",
+          "kontenjan": 65,
+          "enKucuk": 78.19152,
+          "enBuyuk": 94.30245
+        },
+        {
+          "unvan": "Hazine Avukatı",
+          "duzey": "Lisans",
+          "kontenjan": 60,
+          "enKucuk": 92.29918,
+          "enBuyuk": 97.16632
+        },
+        {
+          "unvan": "Memur",
+          "duzey": "Ön lisans",
+          "kontenjan": 57,
+          "enKucuk": 76.59198,
+          "enBuyuk": 95.3363
+        },
+        {
+          "unvan": "Veteriner Sağlık Teknisyeni",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 46,
+          "enKucuk": 71.25179,
+          "enBuyuk": 85.28961
+        },
+        {
+          "unvan": "İcra Memuru",
+          "duzey": "Lisans",
+          "kontenjan": 38,
+          "enKucuk": 83.82544,
+          "enBuyuk": 92.96599
+        },
+        {
+          "unvan": "Avukat",
+          "duzey": "Lisans",
+          "kontenjan": 36,
+          "enKucuk": 92.63961,
+          "enBuyuk": 98.64706
+        },
+        {
+          "unvan": "Vagon Teknisyeni",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 34,
+          "enKucuk": 76.78712,
+          "enBuyuk": 89.54746
+        },
+        {
+          "unvan": "Veteriner",
+          "duzey": "Lisans",
+          "kontenjan": 34,
+          "enKucuk": 83.18848,
+          "enBuyuk": 90.41351
+        },
+        {
+          "unvan": "Denizcilik Sörvey Mühendisi",
+          "duzey": "Lisans",
+          "kontenjan": 32,
+          "enKucuk": 72.53497,
+          "enBuyuk": 89.97473
+        },
+        {
+          "unvan": "Bilgisayar İşletmeni",
+          "duzey": "Lisans",
+          "kontenjan": 23,
+          "enKucuk": 76.00331,
+          "enBuyuk": 93.38498
+        },
+        {
+          "unvan": "Veri Hazırlama ve Kontrol İşletmeni",
+          "duzey": "Ön lisans",
+          "kontenjan": 22,
+          "enKucuk": 82.17106,
+          "enBuyuk": 95.47067
+        },
+        {
+          "unvan": "İcra Memuru",
+          "duzey": "Ön lisans",
+          "kontenjan": 19,
+          "enKucuk": 87.07431,
+          "enBuyuk": 91.42056
+        },
+        {
+          "unvan": "Kondoktör",
+          "duzey": "Ön lisans",
+          "kontenjan": 14,
+          "enKucuk": 76.12164,
+          "enBuyuk": 87.96052
+        },
+        {
+          "unvan": "Anbar Memuru",
+          "duzey": "Lisans",
+          "kontenjan": 14,
+          "enKucuk": 73.24575,
+          "enBuyuk": 85.60716
+        },
+        {
+          "unvan": "Teknisyen",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 13,
+          "enKucuk": 85.14624,
+          "enBuyuk": 98.89347
+        },
+        {
+          "unvan": "Sağlık Memuru",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 9,
+          "enKucuk": 84.1891,
+          "enBuyuk": 90.63778
+        },
+        {
+          "unvan": "İş Makinası Sürücüsü",
+          "duzey": "Ön lisans",
+          "kontenjan": 9,
+          "enKucuk": 83.0222,
+          "enBuyuk": 87.12202
+        },
+        {
+          "unvan": "Şoför",
+          "duzey": "Ön lisans",
+          "kontenjan": 8,
+          "enKucuk": 89.36866,
+          "enBuyuk": 96.0219
+        },
+        {
+          "unvan": "Apron Memuru",
+          "duzey": "Lisans",
+          "kontenjan": 7,
+          "enKucuk": 87.9541,
+          "enBuyuk": 90.96873
+        },
+        {
+          "unvan": "Veri Hazırlama ve Kontrol İşletmeni",
+          "duzey": "Lisans",
+          "kontenjan": 6,
+          "enKucuk": 86.17042,
+          "enBuyuk": 90.82851
+        },
+        {
+          "unvan": "İstatistikçi",
+          "duzey": "Lisans",
+          "kontenjan": 6,
+          "enKucuk": 83.91534,
+          "enBuyuk": 87.26149
+        },
+        {
+          "unvan": "Puantör",
+          "duzey": "Lisans",
+          "kontenjan": 6,
+          "enKucuk": 82.63123,
+          "enBuyuk": 84.66516
+        },
+        {
+          "unvan": "Köprü Operatörü",
+          "duzey": "Ön lisans",
+          "kontenjan": 5,
+          "enKucuk": 83.25299,
+          "enBuyuk": 84.59977
+        },
+        {
+          "unvan": "Aşçı",
+          "duzey": "Ön lisans",
+          "kontenjan": 5,
+          "enKucuk": 85.48309,
+          "enBuyuk": 91.55493
+        },
+        {
+          "unvan": "Bilgisayar İşletmeni",
+          "duzey": "Ön lisans",
+          "kontenjan": 4,
+          "enKucuk": 83.52084,
+          "enBuyuk": 85.54445
+        },
+        {
+          "unvan": "Mütercim",
+          "duzey": "Lisans",
+          "kontenjan": 4,
+          "enKucuk": 83.30533,
+          "enBuyuk": 88.90541
+        },
+        {
+          "unvan": "Veri HAZ.VE Kont. İşletmeni",
+          "duzey": "Lisans",
+          "kontenjan": 4,
+          "enKucuk": 83.16308,
+          "enBuyuk": 84.78762
+        },
+        {
+          "unvan": "Aşçı",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 3,
+          "enKucuk": 89.17299,
+          "enBuyuk": 91.90807
+        },
+        {
+          "unvan": "Hizmetli",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 2,
+          "enKucuk": 99.40346,
+          "enBuyuk": 100
+        },
+        {
+          "unvan": "Laborant",
+          "duzey": "Ön lisans",
+          "kontenjan": 2,
+          "enKucuk": 87.77067,
+          "enBuyuk": 92.10804
+        },
+        {
+          "unvan": "Koruma ve Güvenlik Görevlisi",
+          "duzey": "Ön lisans",
+          "kontenjan": 2,
+          "enKucuk": 79.41902,
+          "enBuyuk": 84.52288
+        },
+        {
+          "unvan": "Sağlık Teknikeri",
+          "duzey": "Ön lisans",
+          "kontenjan": 2,
+          "enKucuk": 91.60752,
+          "enBuyuk": 92.89783
+        },
+        {
+          "unvan": "Mimar",
+          "duzey": "Lisans",
+          "kontenjan": 2,
+          "enKucuk": 94.60742,
+          "enBuyuk": 96.42298
+        },
+        {
+          "unvan": "Psikolog",
+          "duzey": "Lisans",
+          "kontenjan": 2,
+          "enKucuk": 92.88541,
+          "enBuyuk": 93.56748
+        },
+        {
+          "unvan": "Uzman",
+          "duzey": "Lisans",
+          "kontenjan": 2,
+          "enKucuk": 77.00332,
+          "enBuyuk": 85.21107
+        },
+        {
+          "unvan": "Satınalma Memuru",
+          "duzey": "Lisans",
+          "kontenjan": 2,
+          "enKucuk": 82.60583,
+          "enBuyuk": 83.68805
+        },
+        {
+          "unvan": "Hizmetli",
+          "duzey": "Ön lisans",
+          "kontenjan": 1,
+          "enKucuk": 91.12253,
+          "enBuyuk": 91.12253
+        },
+        {
+          "unvan": "Veri HAZ.VE Kont. İşletmeni",
+          "duzey": "Ön lisans",
+          "kontenjan": 1,
+          "enKucuk": 83.61915,
+          "enBuyuk": 83.61915
+        },
+        {
+          "unvan": "Veteriner Sağlık Teknikeri",
+          "duzey": "Ön lisans",
+          "kontenjan": 1,
+          "enKucuk": 90.48665,
+          "enBuyuk": 90.48665
+        },
+        {
+          "unvan": "Şehir Plancısı",
+          "duzey": "Lisans",
+          "kontenjan": 1,
+          "enKucuk": 89.90745,
+          "enBuyuk": 89.90745
+        },
+        {
+          "unvan": "Merkezi Satınalma Uzman Yrd.",
+          "duzey": "Lisans",
+          "kontenjan": 1,
+          "enKucuk": 81.4402,
+          "enBuyuk": 81.4402
+        },
+        {
+          "unvan": "Hemşire",
+          "duzey": "Lisans",
+          "kontenjan": 1,
+          "enKucuk": 90.69713,
+          "enBuyuk": 90.69713
+        },
+        {
+          "unvan": "Fizyoterapist",
+          "duzey": "Lisans",
+          "kontenjan": 1,
+          "enKucuk": 92.20482,
+          "enBuyuk": 92.20482
+        },
+        {
+          "unvan": "Çocuk Gelişimcisi",
+          "duzey": "Lisans",
+          "kontenjan": 1,
+          "enKucuk": 90.30753,
+          "enBuyuk": 90.30753
+        },
+        {
+          "unvan": "Biolog",
+          "duzey": "Lisans",
+          "kontenjan": 1,
+          "enKucuk": 92.28182,
+          "enBuyuk": 92.28182
+        },
+        {
+          "unvan": "Sağlık Memuru",
+          "duzey": "Lisans",
+          "kontenjan": 1,
+          "enKucuk": 86.35698,
+          "enBuyuk": 86.35698
+        },
+        {
+          "unvan": "Kütüphaneci",
+          "duzey": "Lisans",
+          "kontenjan": 1,
+          "enKucuk": 85.15271,
+          "enBuyuk": 85.15271
+        },
+        {
+          "unvan": "Programcı",
+          "duzey": "Lisans",
+          "kontenjan": 1,
+          "enKucuk": 86.91619,
+          "enBuyuk": 86.91619
+        }
+      ],
+      "ozet": {
+        "tercihYapan": 303918,
+        "kodSayisi": 864,
+        "kontenjan": 1615,
+        "yerlesen": 1615
+      }
+    },
+    {
+      "donem": "2025-1",
+      "osymDonem": "KPSS-2025/1",
+      "sonucTarihi": "2025-07-23",
+      "kaynakUrl": "https://kadroatlasi.com.tr/yerlestirme/kpss-2025-1",
+      "kaynakPdf": "https://dokuman.osym.gov.tr/pdfdokuman/2025/KPSS/TERCIH1/minmaxort23072025.pdf https://dokuman.osym.gov.tr/pdfdokuman/2025/KPSS/TERCIH1/minmaxonl23072025.pdf https://dokuman.osym.gov.tr/pdfdokuman/2025/KPSS/TERCIH1/minmaxlisans23072025.pdf",
+      "unvanlar": [
+        {
+          "unvan": "Mühendis",
+          "duzey": "Lisans",
+          "kontenjan": 426,
+          "enKucuk": 61.01451,
+          "enBuyuk": 100
+        },
+        {
+          "unvan": "Hemşire",
+          "duzey": "Lisans",
+          "kontenjan": 275,
+          "enKucuk": 72.35172,
+          "enBuyuk": 87.168
+        },
+        {
+          "unvan": "Memur",
+          "duzey": "Lisans",
+          "kontenjan": 262,
+          "enKucuk": 76.59838,
+          "enBuyuk": 97.8565
+        },
+        {
+          "unvan": "Destek Personeli",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 162,
+          "enKucuk": 74.06741,
+          "enBuyuk": 99.15732
+        },
+        {
+          "unvan": "Şoför",
+          "duzey": "Ön lisans",
+          "kontenjan": 123,
+          "enKucuk": 82.3639,
+          "enBuyuk": 95.80764
+        },
+        {
+          "unvan": "Koruma ve Güvenlik Görevlisi",
+          "duzey": "Ön lisans",
+          "kontenjan": 121,
+          "enKucuk": 72.61,
+          "enBuyuk": 87.38987
+        },
+        {
+          "unvan": "Teknisyen",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 119,
+          "enKucuk": 72.16298,
+          "enBuyuk": 97.61383
+        },
+        {
+          "unvan": "Tekniker",
+          "duzey": "Ön lisans",
+          "kontenjan": 107,
+          "enKucuk": 72.73271,
+          "enBuyuk": 99.81304
+        },
+        {
+          "unvan": "Avukat",
+          "duzey": "Lisans",
+          "kontenjan": 105,
+          "enKucuk": 90.69558,
+          "enBuyuk": 96.98624
+        },
+        {
+          "unvan": "Hazine Avukatı",
+          "duzey": "Lisans",
+          "kontenjan": 105,
+          "enKucuk": 90.7842,
+          "enBuyuk": 94.60742
+        },
+        {
+          "unvan": "Vagon Teknisyeni",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 65,
+          "enKucuk": 73.3143,
+          "enBuyuk": 88.22153
+        },
+        {
+          "unvan": "Veri Hazırlama ve Kontrol İşletmeni",
+          "duzey": "Lisans",
+          "kontenjan": 65,
+          "enKucuk": 69.92014,
+          "enBuyuk": 92.99092
+        },
+        {
+          "unvan": "Büro Personeli",
+          "duzey": "Lisans",
+          "kontenjan": 63,
+          "enKucuk": 72.65709,
+          "enBuyuk": 91.80272
+        },
+        {
+          "unvan": "Hizmetli",
+          "duzey": "Ön lisans",
+          "kontenjan": 55,
+          "enKucuk": 87.18338,
+          "enBuyuk": 92.32618
+        },
+        {
+          "unvan": "Hareket Memuru",
+          "duzey": "Lisans",
+          "kontenjan": 55,
+          "enKucuk": 74.5508,
+          "enBuyuk": 87.02906
+        },
+        {
+          "unvan": "Sağlık Teknikeri",
+          "duzey": "Ön lisans",
+          "kontenjan": 54,
+          "enKucuk": 80.70744,
+          "enBuyuk": 91.1303
+        },
+        {
+          "unvan": "Büro Personeli",
+          "duzey": "Ön lisans",
+          "kontenjan": 49,
+          "enKucuk": 72.0257,
+          "enBuyuk": 97.59559
+        },
+        {
+          "unvan": "Sürveyan",
+          "duzey": "Lisans",
+          "kontenjan": 42,
+          "enKucuk": 74.5121,
+          "enBuyuk": 85.07328
+        },
+        {
+          "unvan": "Diğer Teknik Hizmet Personeli",
+          "duzey": "Lisans",
+          "kontenjan": 41,
+          "enKucuk": 73.63535,
+          "enBuyuk": 81.91166
+        },
+        {
+          "unvan": "İcra Memuru",
+          "duzey": "Ön lisans",
+          "kontenjan": 35,
+          "enKucuk": 85.69247,
+          "enBuyuk": 90.21203
+        },
+        {
+          "unvan": "Veri Hazırlama ve Kontrol İşletmeni",
+          "duzey": "Ön lisans",
+          "kontenjan": 29,
+          "enKucuk": 73.69581,
+          "enBuyuk": 93.3351
+        },
+        {
+          "unvan": "Memur",
+          "duzey": "Ön lisans",
+          "kontenjan": 26,
+          "enKucuk": 75.88597,
+          "enBuyuk": 98.28118
+        },
+        {
+          "unvan": "Kondoktör",
+          "duzey": "Ön lisans",
+          "kontenjan": 25,
+          "enKucuk": 74.39406,
+          "enBuyuk": 86.25435
+        },
+        {
+          "unvan": "Muhasebeci",
+          "duzey": "Ön lisans",
+          "kontenjan": 25,
+          "enKucuk": 80.03838,
+          "enBuyuk": 84.57936
+        },
+        {
+          "unvan": "İcra Memuru",
+          "duzey": "Lisans",
+          "kontenjan": 25,
+          "enKucuk": 81.31368,
+          "enBuyuk": 90.7588
+        },
+        {
+          "unvan": "Memur (Hat Bakım Onarım Memuru)",
+          "duzey": "Ön lisans",
+          "kontenjan": 24,
+          "enKucuk": 73.7241,
+          "enBuyuk": 88.88078
+        },
+        {
+          "unvan": "Hemşire",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 22,
+          "enKucuk": 79.3855,
+          "enBuyuk": 83.77402
+        },
+        {
+          "unvan": "Bilgisayar İşletmeni",
+          "duzey": "Lisans",
+          "kontenjan": 19,
+          "enKucuk": 74.90413,
+          "enBuyuk": 83.93628
+        },
+        {
+          "unvan": "Denizcilik Sörvey Mühendisi",
+          "duzey": "Lisans",
+          "kontenjan": 14,
+          "enKucuk": 68.81651,
+          "enBuyuk": 80.41722
+        },
+        {
+          "unvan": "Mimar",
+          "duzey": "Lisans",
+          "kontenjan": 12,
+          "enKucuk": 90.77974,
+          "enBuyuk": 95.44587
+        },
+        {
+          "unvan": "Aşçı",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 9,
+          "enKucuk": 85.21057,
+          "enBuyuk": 91.69618
+        },
+        {
+          "unvan": "Merkezi Satınalma Uzman Yrd.",
+          "duzey": "Lisans",
+          "kontenjan": 9,
+          "enKucuk": 75.85903,
+          "enBuyuk": 91.1609
+        },
+        {
+          "unvan": "Veteriner",
+          "duzey": "Lisans",
+          "kontenjan": 9,
+          "enKucuk": 83.7791,
+          "enBuyuk": 90.71652
+        },
+        {
+          "unvan": "İstatistikçi",
+          "duzey": "Lisans",
+          "kontenjan": 9,
+          "enKucuk": 76.24262,
+          "enBuyuk": 82.45554
+        },
+        {
+          "unvan": "Veteriner Sağlık Teknisyeni",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 7,
+          "enKucuk": 71.99739,
+          "enBuyuk": 82.22184
+        },
+        {
+          "unvan": "Destek Personeli",
+          "duzey": "Ön lisans",
+          "kontenjan": 6,
+          "enKucuk": 74.21974,
+          "enBuyuk": 88.83795
+        },
+        {
+          "unvan": "Diyetisyen",
+          "duzey": "Lisans",
+          "kontenjan": 6,
+          "enKucuk": 91.05134,
+          "enBuyuk": 93.9656
+        },
+        {
+          "unvan": "Hizmetli",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 4,
+          "enKucuk": 94.82495,
+          "enBuyuk": 95.26943
+        },
+        {
+          "unvan": "Bilgisayar İşletmeni",
+          "duzey": "Ön lisans",
+          "kontenjan": 4,
+          "enKucuk": 86.55038,
+          "enBuyuk": 90.18862
+        },
+        {
+          "unvan": "Muhasebeci",
+          "duzey": "Lisans",
+          "kontenjan": 4,
+          "enKucuk": 80.43896,
+          "enBuyuk": 81.87694
+        },
+        {
+          "unvan": "Satınalma Memuru",
+          "duzey": "Lisans",
+          "kontenjan": 4,
+          "enKucuk": 81.19926,
+          "enBuyuk": 83.56316
+        },
+        {
+          "unvan": "Psikolog",
+          "duzey": "Lisans",
+          "kontenjan": 4,
+          "enKucuk": 89.24024,
+          "enBuyuk": 90.22452
+        },
+        {
+          "unvan": "Anbar Memuru",
+          "duzey": "Lisans",
+          "kontenjan": 4,
+          "enKucuk": 80.64085,
+          "enBuyuk": 81.54097
+        },
+        {
+          "unvan": "Şehir Plancısı",
+          "duzey": "Lisans",
+          "kontenjan": 4,
+          "enKucuk": 86.62568,
+          "enBuyuk": 89.17857
+        },
+        {
+          "unvan": "Kütüphaneci",
+          "duzey": "Lisans",
+          "kontenjan": 4,
+          "enKucuk": 80.9515,
+          "enBuyuk": 83.34559
+        },
+        {
+          "unvan": "Puantör",
+          "duzey": "Lisans",
+          "kontenjan": 4,
+          "enKucuk": 80.87734,
+          "enBuyuk": 85.46133
+        },
+        {
+          "unvan": "Kimyager",
+          "duzey": "Lisans",
+          "kontenjan": 4,
+          "enKucuk": 84.14776,
+          "enBuyuk": 90.99373
+        },
+        {
+          "unvan": "İş Makinası Sürücüsü",
+          "duzey": "Ön lisans",
+          "kontenjan": 3,
+          "enKucuk": 84.41869,
+          "enBuyuk": 88.98985
+        },
+        {
+          "unvan": "Apron Memuru",
+          "duzey": "Lisans",
+          "kontenjan": 3,
+          "enKucuk": 89.28901,
+          "enBuyuk": 92.72019
+        },
+        {
+          "unvan": "Programcı",
+          "duzey": "Lisans",
+          "kontenjan": 3,
+          "enKucuk": 82.37699,
+          "enBuyuk": 85.54191
+        },
+        {
+          "unvan": "Mütercim",
+          "duzey": "Lisans",
+          "kontenjan": 3,
+          "enKucuk": 81.051,
+          "enBuyuk": 84.16066
+        },
+        {
+          "unvan": "Aşçı",
+          "duzey": "Ön lisans",
+          "kontenjan": 2,
+          "enKucuk": 85.55222,
+          "enBuyuk": 86.18134
+        },
+        {
+          "unvan": "Ambar Memuru",
+          "duzey": "Lisans",
+          "kontenjan": 2,
+          "enKucuk": 91.58718,
+          "enBuyuk": 92.57193
+        },
+        {
+          "unvan": "Aşçı",
+          "duzey": "Lisans",
+          "kontenjan": 2,
+          "enKucuk": 80.85842,
+          "enBuyuk": 81.21013
+        },
+        {
+          "unvan": "Koruma ve Güvenlik Görevlisi",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 1,
+          "enKucuk": 91.06238,
+          "enBuyuk": 91.06238
+        },
+        {
+          "unvan": "Şoför",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 1,
+          "enKucuk": 94.20016,
+          "enBuyuk": 94.20016
+        },
+        {
+          "unvan": "Sağlık Memuru",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 1,
+          "enKucuk": 86.83611,
+          "enBuyuk": 86.83611
+        },
+        {
+          "unvan": "Dava Takip Memuru",
+          "duzey": "Ön lisans",
+          "kontenjan": 1,
+          "enKucuk": 90.36493,
+          "enBuyuk": 90.36493
+        },
+        {
+          "unvan": "Fizyoterapist",
+          "duzey": "Lisans",
+          "kontenjan": 1,
+          "enKucuk": 91.61663,
+          "enBuyuk": 91.61663
+        },
+        {
+          "unvan": "Şoför",
+          "duzey": "Lisans",
+          "kontenjan": 1,
+          "enKucuk": 91.1992,
+          "enBuyuk": 91.1992
+        },
+        {
+          "unvan": "Heykeltraş",
+          "duzey": "Lisans",
+          "kontenjan": 1,
+          "enKucuk": 69.1489,
+          "enBuyuk": 69.1489
+        },
+        {
+          "unvan": "Veteriner Hekim",
+          "duzey": "Lisans",
+          "kontenjan": 1,
+          "enKucuk": 91.23547,
+          "enBuyuk": 91.23547
+        },
+        {
+          "unvan": "Uzman",
+          "duzey": "Lisans",
+          "kontenjan": 1,
+          "enKucuk": 82.08086,
+          "enBuyuk": 82.08086
+        },
+        {
+          "unvan": "Veri HAZ.VE Kont. İşletmeni",
+          "duzey": "Lisans",
+          "kontenjan": 1,
+          "enKucuk": 81.8552,
+          "enBuyuk": 81.8552
+        }
+      ],
+      "ozet": {
+        "tercihYapan": 292377,
+        "kodSayisi": 1391,
+        "kontenjan": 2673,
+        "yerlesen": 2655
+      }
+    },
+    {
+      "donem": "2025-2",
+      "osymDonem": "KPSS-2025/2",
+      "sonucTarihi": "2026-01-07",
+      "kaynakUrl": "https://kadroatlasi.com.tr/yerlestirme/kpss-2025-2",
+      "kaynakPdf": "https://dokuman.osym.gov.tr/pdfdokuman/2025/KPSS/TERCIH2/minmaxort07012025.pdf https://dokuman.osym.gov.tr/pdfdokuman/2025/KPSS/TERCIH2/minmaxonl07012026.pdf https://dokuman.osym.gov.tr/pdfdokuman/2025/KPSS/TERCIH2/minmaxlisans07012026.pdf",
+      "unvanlar": [
+        {
+          "unvan": "Mühendis",
+          "duzey": "Lisans",
+          "kontenjan": 775,
+          "enKucuk": 72.62204,
+          "enBuyuk": 96.50113
+        },
+        {
+          "unvan": "Destek Personeli",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 510,
+          "enKucuk": 67.22053,
+          "enBuyuk": 99.40346
+        },
+        {
+          "unvan": "Büro Personeli",
+          "duzey": "Ön lisans",
+          "kontenjan": 499,
+          "enKucuk": 76.25989,
+          "enBuyuk": 94.93509
+        },
+        {
+          "unvan": "Memur",
+          "duzey": "Lisans",
+          "kontenjan": 260,
+          "enKucuk": 68.17874,
+          "enBuyuk": 97.85853
+        },
+        {
+          "unvan": "Büro Personeli",
+          "duzey": "Lisans",
+          "kontenjan": 246,
+          "enKucuk": 69.76985,
+          "enBuyuk": 91.48768
+        },
+        {
+          "unvan": "Tekniker",
+          "duzey": "Ön lisans",
+          "kontenjan": 163,
+          "enKucuk": 66.03764,
+          "enBuyuk": 96.44065
+        },
+        {
+          "unvan": "Koruma ve Güvenlik Görevlisi",
+          "duzey": "Ön lisans",
+          "kontenjan": 160,
+          "enKucuk": 69.66712,
+          "enBuyuk": 87.44246
+        },
+        {
+          "unvan": "Memur (Hat Bakım Onarım Memuru)",
+          "duzey": "Ön lisans",
+          "kontenjan": 137,
+          "enKucuk": 70.85812,
+          "enBuyuk": 93.88145
+        },
+        {
+          "unvan": "Destek Personeli",
+          "duzey": "Ön lisans",
+          "kontenjan": 107,
+          "enKucuk": 74.17104,
+          "enBuyuk": 93.82686
+        },
+        {
+          "unvan": "Hemşire",
+          "duzey": "Lisans",
+          "kontenjan": 107,
+          "enKucuk": 75.44159,
+          "enBuyuk": 79.39221
+        },
+        {
+          "unvan": "Teknisyen",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 91,
+          "enKucuk": 69.73052,
+          "enBuyuk": 90.30475
+        },
+        {
+          "unvan": "Hareket Memuru",
+          "duzey": "Lisans",
+          "kontenjan": 89,
+          "enKucuk": 71.44958,
+          "enBuyuk": 84.97135
+        },
+        {
+          "unvan": "Sağlık Teknikeri",
+          "duzey": "Ön lisans",
+          "kontenjan": 73,
+          "enKucuk": 78.9458,
+          "enBuyuk": 92.10416
+        },
+        {
+          "unvan": "Mimar",
+          "duzey": "Lisans",
+          "kontenjan": 68,
+          "enKucuk": 88.69791,
+          "enBuyuk": 95.36373
+        },
+        {
+          "unvan": "Şoför",
+          "duzey": "Ön lisans",
+          "kontenjan": 55,
+          "enKucuk": 65.24885,
+          "enBuyuk": 86.57667
+        },
+        {
+          "unvan": "Hemşire",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 36,
+          "enKucuk": 79.19467,
+          "enBuyuk": 86.78264
+        },
+        {
+          "unvan": "Şehir Plancısı",
+          "duzey": "Lisans",
+          "kontenjan": 36,
+          "enKucuk": 83.68805,
+          "enBuyuk": 93.1739
+        },
+        {
+          "unvan": "Memur",
+          "duzey": "Ön lisans",
+          "kontenjan": 31,
+          "enKucuk": 77.29222,
+          "enBuyuk": 88.73565
+        },
+        {
+          "unvan": "Avukat",
+          "duzey": "Lisans",
+          "kontenjan": 30,
+          "enKucuk": 90.85188,
+          "enBuyuk": 96.48222
+        },
+        {
+          "unvan": "Veri Hazırlama ve Kontrol İşletmeni",
+          "duzey": "Lisans",
+          "kontenjan": 27,
+          "enKucuk": 71.17602,
+          "enBuyuk": 93.88745
+        },
+        {
+          "unvan": "Bilgisayar İşletmeni",
+          "duzey": "Lisans",
+          "kontenjan": 21,
+          "enKucuk": 70.26583,
+          "enBuyuk": 83.19051
+        },
+        {
+          "unvan": "Sürveyan",
+          "duzey": "Lisans",
+          "kontenjan": 20,
+          "enKucuk": 57.05991,
+          "enBuyuk": 72.45722
+        },
+        {
+          "unvan": "Vagon Teknisyeni",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 13,
+          "enKucuk": 73.20669,
+          "enBuyuk": 78.02081
+        },
+        {
+          "unvan": "Veteriner",
+          "duzey": "Lisans",
+          "kontenjan": 12,
+          "enKucuk": 82.14854,
+          "enBuyuk": 85.60716
+        },
+        {
+          "unvan": "Veteriner Sağlık Teknisyeni",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 11,
+          "enKucuk": 70.53143,
+          "enBuyuk": 79.01555
+        },
+        {
+          "unvan": "Diğer Teknik Hizmet Personeli",
+          "duzey": "Lisans",
+          "kontenjan": 11,
+          "enKucuk": 73.05318,
+          "enBuyuk": 82.6421
+        },
+        {
+          "unvan": "Apron Memuru",
+          "duzey": "Lisans",
+          "kontenjan": 10,
+          "enKucuk": 86.45891,
+          "enBuyuk": 88.42874
+        },
+        {
+          "unvan": "Veznedar",
+          "duzey": "Lisans",
+          "kontenjan": 8,
+          "enKucuk": 80.00863,
+          "enBuyuk": 85.12002
+        },
+        {
+          "unvan": "Hizmetli",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 7,
+          "enKucuk": 93.49935,
+          "enBuyuk": 96.58182
+        },
+        {
+          "unvan": "Aşçı",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 7,
+          "enKucuk": 76.70273,
+          "enBuyuk": 84.52029
+        },
+        {
+          "unvan": "Veri Hazırlama ve Kontrol İşletmeni",
+          "duzey": "Ön lisans",
+          "kontenjan": 7,
+          "enKucuk": 84.75178,
+          "enBuyuk": 92.36324
+        },
+        {
+          "unvan": "Güvenlik Görevlisi",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 6,
+          "enKucuk": 86.24859,
+          "enBuyuk": 89.79811
+        },
+        {
+          "unvan": "İtfaiyeci",
+          "duzey": "Ön lisans",
+          "kontenjan": 6,
+          "enKucuk": 82.74759,
+          "enBuyuk": 85.23278
+        },
+        {
+          "unvan": "Sekreter",
+          "duzey": "Ön lisans",
+          "kontenjan": 6,
+          "enKucuk": 85.59704,
+          "enBuyuk": 90.03284
+        },
+        {
+          "unvan": "Anbar Memuru",
+          "duzey": "Ön lisans",
+          "kontenjan": 6,
+          "enKucuk": 79.52809,
+          "enBuyuk": 80.39965
+        },
+        {
+          "unvan": "Ebe",
+          "duzey": "Lisans",
+          "kontenjan": 6,
+          "enKucuk": 74.44847,
+          "enBuyuk": 79.16735
+        },
+        {
+          "unvan": "Biolog",
+          "duzey": "Lisans",
+          "kontenjan": 6,
+          "enKucuk": 85.05477,
+          "enBuyuk": 85.37028
+        },
+        {
+          "unvan": "Şoför",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 5,
+          "enKucuk": 86.28702,
+          "enBuyuk": 93.19523
+        },
+        {
+          "unvan": "İş Makinası Sürücüsü",
+          "duzey": "Ön lisans",
+          "kontenjan": 5,
+          "enKucuk": 82.24218,
+          "enBuyuk": 83.36694
+        },
+        {
+          "unvan": "Fizyoterapist",
+          "duzey": "Lisans",
+          "kontenjan": 5,
+          "enKucuk": 90.2439,
+          "enBuyuk": 90.94739
+        },
+        {
+          "unvan": "Programcı",
+          "duzey": "Lisans",
+          "kontenjan": 5,
+          "enKucuk": 85.22397,
+          "enBuyuk": 91.19312
+        },
+        {
+          "unvan": "Merkezi Satınalma Uzman Yrd.",
+          "duzey": "Lisans",
+          "kontenjan": 5,
+          "enKucuk": 84.89962,
+          "enBuyuk": 86.88681
+        },
+        {
+          "unvan": "Veteriner Hekim",
+          "duzey": "Lisans",
+          "kontenjan": 5,
+          "enKucuk": 82.84474,
+          "enBuyuk": 88.37153
+        },
+        {
+          "unvan": "Evlendirme Memuru",
+          "duzey": "Lisans",
+          "kontenjan": 5,
+          "enKucuk": 81.03006,
+          "enBuyuk": 81.64452
+        },
+        {
+          "unvan": "İcra Memuru",
+          "duzey": "Lisans",
+          "kontenjan": 4,
+          "enKucuk": 81.36448,
+          "enBuyuk": 82.75011
+        },
+        {
+          "unvan": "Sağlık Memuru",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 3,
+          "enKucuk": 81.08406,
+          "enBuyuk": 81.41225
+        },
+        {
+          "unvan": "Diyetisyen",
+          "duzey": "Lisans",
+          "kontenjan": 3,
+          "enKucuk": 91.34543,
+          "enBuyuk": 91.9724
+        },
+        {
+          "unvan": "Mütercim",
+          "duzey": "Lisans",
+          "kontenjan": 3,
+          "enKucuk": 66.57109,
+          "enBuyuk": 81.22952
+        },
+        {
+          "unvan": "Kondoktör",
+          "duzey": "Ön lisans",
+          "kontenjan": 2,
+          "enKucuk": 74.49536,
+          "enBuyuk": 75.77978
+        },
+        {
+          "unvan": "Kütüphaneci",
+          "duzey": "Lisans",
+          "kontenjan": 2,
+          "enKucuk": 80.19519,
+          "enBuyuk": 81.2714
+        },
+        {
+          "unvan": "Psikolog",
+          "duzey": "Lisans",
+          "kontenjan": 2,
+          "enKucuk": 88.57505,
+          "enBuyuk": 89.11893
+        },
+        {
+          "unvan": "Kimyager",
+          "duzey": "Lisans",
+          "kontenjan": 2,
+          "enKucuk": 82.79239,
+          "enBuyuk": 83.894
+        },
+        {
+          "unvan": "Tahsildar",
+          "duzey": "Lisans",
+          "kontenjan": 2,
+          "enKucuk": 80.31407,
+          "enBuyuk": 88.93081
+        },
+        {
+          "unvan": "Puantör",
+          "duzey": "Lisans",
+          "kontenjan": 2,
+          "enKucuk": 79.63395,
+          "enBuyuk": 80.15088
+        },
+        {
+          "unvan": "Köprü Operatörü",
+          "duzey": "Ön lisans",
+          "kontenjan": 1,
+          "enKucuk": 84.20155,
+          "enBuyuk": 84.20155
+        },
+        {
+          "unvan": "Aşçı",
+          "duzey": "Ön lisans",
+          "kontenjan": 1,
+          "enKucuk": 86.06838,
+          "enBuyuk": 86.06838
+        },
+        {
+          "unvan": "İcra Memuru",
+          "duzey": "Ön lisans",
+          "kontenjan": 1,
+          "enKucuk": 87.55442,
+          "enBuyuk": 87.55442
+        },
+        {
+          "unvan": "Bilgisayar İşletmeni",
+          "duzey": "Ön lisans",
+          "kontenjan": 1,
+          "enKucuk": 83.403,
+          "enBuyuk": 83.403
+        },
+        {
+          "unvan": "Sağlık Memuru",
+          "duzey": "Ön lisans",
+          "kontenjan": 1,
+          "enKucuk": 94.71695,
+          "enBuyuk": 94.71695
+        },
+        {
+          "unvan": "Grafiker",
+          "duzey": "Lisans",
+          "kontenjan": 1,
+          "enKucuk": 76.3365,
+          "enBuyuk": 76.3365
+        },
+        {
+          "unvan": "Koruma ve Güvenlik Görevlisi",
+          "duzey": "Lisans",
+          "kontenjan": 1,
+          "enKucuk": 89.08306,
+          "enBuyuk": 89.08306
+        },
+        {
+          "unvan": "Muhasebeci",
+          "duzey": "Lisans",
+          "kontenjan": 1,
+          "enKucuk": 81.10618,
+          "enBuyuk": 81.10618
+        },
+        {
+          "unvan": "Odyolog",
+          "duzey": "Lisans",
+          "kontenjan": 1,
+          "enKucuk": 92.40428,
+          "enBuyuk": 92.40428
+        }
+      ],
+      "ozet": {
+        "tercihYapan": 332715,
+        "kodSayisi": 1808,
+        "kontenjan": 3732,
+        "yerlesen": 3729
+      }
+    },
+    {
+      "donem": "2026-1",
+      "osymDonem": "KPSS-2026/1",
+      "sonucTarihi": "2026-07-24",
+      "kaynakUrl": "https://kadroatlasi.com.tr/yerlestirme/kpss-2026-1",
+      "kaynakPdf": "https://dokuman.osym.gov.tr/web/2026/7/kpss-20261-yerlestirme-sonuclarina-liskin-en-kucuk-ve-en-buyuk-puanlar-ortaogretm-2477sk0t.pdf https://dokuman.osym.gov.tr/web/2026/7/kpss-20261-yerlestirme-sonuclarina-liskin-en-kucuk-ve-en-buyuk-puanlar-on-lsans-24zbk8tg.pdf https://dokuman.osym.gov.tr/web/2026/7/kpss-20261-yerlestirme-sonuclarina-liskin-en-kucuk-ve-en-buyuk-puanlar-lsans-24q42vum.pdf",
+      "unvanlar": [
+        {
+          "unvan": "Tekniker",
+          "duzey": "Ön lisans",
+          "kontenjan": 451,
+          "enKucuk": 71.34011,
+          "enBuyuk": 97.54887
+        },
+        {
+          "unvan": "Mühendis",
+          "duzey": "Lisans",
+          "kontenjan": 331,
+          "enKucuk": 71.58696,
+          "enBuyuk": 94.74083
+        },
+        {
+          "unvan": "Memur",
+          "duzey": "Lisans",
+          "kontenjan": 170,
+          "enKucuk": 74.47022,
+          "enBuyuk": 96.99915
+        },
+        {
+          "unvan": "İcra Memuru",
+          "duzey": "Lisans",
+          "kontenjan": 136,
+          "enKucuk": 78.94134,
+          "enBuyuk": 90.76326
+        },
+        {
+          "unvan": "Teknisyen",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 108,
+          "enKucuk": 69.03422,
+          "enBuyuk": 92.34353
+        },
+        {
+          "unvan": "Destek Personeli",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 92,
+          "enKucuk": 68.8566,
+          "enBuyuk": 96.89948
+        },
+        {
+          "unvan": "Koruma ve Güvenlik Görevlisi",
+          "duzey": "Ön lisans",
+          "kontenjan": 75,
+          "enKucuk": 69.58723,
+          "enBuyuk": 87.38011
+        },
+        {
+          "unvan": "Avukat",
+          "duzey": "Lisans",
+          "kontenjan": 74,
+          "enKucuk": 90.57224,
+          "enBuyuk": 95.71301
+        },
+        {
+          "unvan": "Büro Personeli",
+          "duzey": "Ön lisans",
+          "kontenjan": 67,
+          "enKucuk": 72.61,
+          "enBuyuk": 86.66921
+        },
+        {
+          "unvan": "Büro Personeli",
+          "duzey": "Lisans",
+          "kontenjan": 57,
+          "enKucuk": 69.23354,
+          "enBuyuk": 91.48039
+        },
+        {
+          "unvan": "Memur",
+          "duzey": "Ön lisans",
+          "kontenjan": 46,
+          "enKucuk": 71.75308,
+          "enBuyuk": 82.62587
+        },
+        {
+          "unvan": "İcra Memuru",
+          "duzey": "Ön lisans",
+          "kontenjan": 39,
+          "enKucuk": 83.94835,
+          "enBuyuk": 90.52559
+        },
+        {
+          "unvan": "Bilgisayar İşletmeni",
+          "duzey": "Lisans",
+          "kontenjan": 34,
+          "enKucuk": 70.98297,
+          "enBuyuk": 90.79507
+        },
+        {
+          "unvan": "Memur (Hat Bakım Onarım Memuru)",
+          "duzey": "Ön lisans",
+          "kontenjan": 32,
+          "enKucuk": 70.82793,
+          "enBuyuk": 89.67057
+        },
+        {
+          "unvan": "Vagon Teknisyeni",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 31,
+          "enKucuk": 71.99889,
+          "enBuyuk": 76.4088
+        },
+        {
+          "unvan": "Denizcilik Sörvey Mühendisi",
+          "duzey": "Lisans",
+          "kontenjan": 30,
+          "enKucuk": 66.60452,
+          "enBuyuk": 80.42208
+        },
+        {
+          "unvan": "Şoför",
+          "duzey": "Ön lisans",
+          "kontenjan": 23,
+          "enKucuk": 64.44542,
+          "enBuyuk": 74.31616
+        },
+        {
+          "unvan": "Destek Personeli",
+          "duzey": "Ön lisans",
+          "kontenjan": 20,
+          "enKucuk": 75.88308,
+          "enBuyuk": 88.60617
+        },
+        {
+          "unvan": "Hareket Memuru",
+          "duzey": "Lisans",
+          "kontenjan": 20,
+          "enKucuk": 73.41495,
+          "enBuyuk": 84.20059
+        },
+        {
+          "unvan": "Veri Hazırlama ve Kontrol İşletmeni",
+          "duzey": "Lisans",
+          "kontenjan": 19,
+          "enKucuk": 71.76704,
+          "enBuyuk": 87.04757
+        },
+        {
+          "unvan": "Veteriner",
+          "duzey": "Lisans",
+          "kontenjan": 18,
+          "enKucuk": 80.82944,
+          "enBuyuk": 90.15724
+        },
+        {
+          "unvan": "Kondoktör",
+          "duzey": "Ön lisans",
+          "kontenjan": 17,
+          "enKucuk": 71.74332,
+          "enBuyuk": 74.65602
+        },
+        {
+          "unvan": "Şoför",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 15,
+          "enKucuk": 86.5482,
+          "enBuyuk": 94.66119
+        },
+        {
+          "unvan": "Enformasyon Memuru",
+          "duzey": "Lisans",
+          "kontenjan": 15,
+          "enKucuk": 80.95434,
+          "enBuyuk": 90.39419
+        },
+        {
+          "unvan": "Veri Hazırlama ve Kontrol İşletmeni",
+          "duzey": "Ön lisans",
+          "kontenjan": 13,
+          "enKucuk": 83.45171,
+          "enBuyuk": 99.14497
+        },
+        {
+          "unvan": "Sağlık Memuru",
+          "duzey": "Ön lisans",
+          "kontenjan": 13,
+          "enKucuk": 85.4295,
+          "enBuyuk": 89.20511
+        },
+        {
+          "unvan": "İstatistikçi",
+          "duzey": "Lisans",
+          "kontenjan": 11,
+          "enKucuk": 72.78806,
+          "enBuyuk": 81.23756
+        },
+        {
+          "unvan": "Dava Takip Memuru",
+          "duzey": "Ön lisans",
+          "kontenjan": 10,
+          "enKucuk": 85.151,
+          "enBuyuk": 91.17025
+        },
+        {
+          "unvan": "Hizmetli",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 9,
+          "enKucuk": 74.71325,
+          "enBuyuk": 96.38047
+        },
+        {
+          "unvan": "Muhasebeci",
+          "duzey": "Ön lisans",
+          "kontenjan": 9,
+          "enKucuk": 81.67831,
+          "enBuyuk": 85.709
+        },
+        {
+          "unvan": "Mimar",
+          "duzey": "Lisans",
+          "kontenjan": 9,
+          "enKucuk": 88.72932,
+          "enBuyuk": 93.85962
+        },
+        {
+          "unvan": "Veteriner Sağlık Teknisyeni",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 7,
+          "enKucuk": 70.4569,
+          "enBuyuk": 78.5861
+        },
+        {
+          "unvan": "Hazine Avukatı",
+          "duzey": "Lisans",
+          "kontenjan": 7,
+          "enKucuk": 90.67416,
+          "enBuyuk": 96.37421
+        },
+        {
+          "unvan": "Sürveyan",
+          "duzey": "Lisans",
+          "kontenjan": 6,
+          "enKucuk": 76.47309,
+          "enBuyuk": 81.96321
+        },
+        {
+          "unvan": "Merkezi Satınalma Uzman Yrd.",
+          "duzey": "Lisans",
+          "kontenjan": 5,
+          "enKucuk": 86.31065,
+          "enBuyuk": 92.28385
+        },
+        {
+          "unvan": "Veri HAZ.VE Kont. İşletmeni",
+          "duzey": "Lisans",
+          "kontenjan": 5,
+          "enKucuk": 79.83585,
+          "enBuyuk": 87.82522
+        },
+        {
+          "unvan": "Bekçi",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 4,
+          "enKucuk": 93.84976,
+          "enBuyuk": 96.93223
+        },
+        {
+          "unvan": "Kimyager",
+          "duzey": "Lisans",
+          "kontenjan": 4,
+          "enKucuk": 80.75042,
+          "enBuyuk": 83.61881
+        },
+        {
+          "unvan": "Anbar Memuru",
+          "duzey": "Lisans",
+          "kontenjan": 4,
+          "enKucuk": 79.60255,
+          "enBuyuk": 86.04147
+        },
+        {
+          "unvan": "Aşçı",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 3,
+          "enKucuk": 78.37606,
+          "enBuyuk": 85.9159
+        },
+        {
+          "unvan": "Güvenlik Görevlisi",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 3,
+          "enKucuk": 89.46809,
+          "enBuyuk": 91.85727
+        },
+        {
+          "unvan": "Sağlık Teknikeri",
+          "duzey": "Ön lisans",
+          "kontenjan": 3,
+          "enKucuk": 85.33119,
+          "enBuyuk": 90.7525
+        },
+        {
+          "unvan": "Kütüphaneci",
+          "duzey": "Lisans",
+          "kontenjan": 3,
+          "enKucuk": 80.89267,
+          "enBuyuk": 83.08047
+        },
+        {
+          "unvan": "Uzman",
+          "duzey": "Lisans",
+          "kontenjan": 3,
+          "enKucuk": 69.28717,
+          "enBuyuk": 84.04226
+        },
+        {
+          "unvan": "Muhasebeci",
+          "duzey": "Lisans",
+          "kontenjan": 3,
+          "enKucuk": 80.02396,
+          "enBuyuk": 81.19082
+        },
+        {
+          "unvan": "Dağıtıcı",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 2,
+          "enKucuk": 98.80391,
+          "enBuyuk": 99.07979
+        },
+        {
+          "unvan": "Sağlık Memuru",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 2,
+          "enKucuk": 80.85297,
+          "enBuyuk": 82.45177
+        },
+        {
+          "unvan": "Hizmetli",
+          "duzey": "Ön lisans",
+          "kontenjan": 2,
+          "enKucuk": 76.67864,
+          "enBuyuk": 77.30487
+        },
+        {
+          "unvan": "Sekreter",
+          "duzey": "Ön lisans",
+          "kontenjan": 2,
+          "enKucuk": 88.03352,
+          "enBuyuk": 93.69249
+        },
+        {
+          "unvan": "Anbar Memuru",
+          "duzey": "Ön lisans",
+          "kontenjan": 2,
+          "enKucuk": 80.98106,
+          "enBuyuk": 81.34821
+        },
+        {
+          "unvan": "Psikolog",
+          "duzey": "Lisans",
+          "kontenjan": 2,
+          "enKucuk": 88.70595,
+          "enBuyuk": 89.53879
+        },
+        {
+          "unvan": "Apron Memuru",
+          "duzey": "Lisans",
+          "kontenjan": 2,
+          "enKucuk": 89.63585,
+          "enBuyuk": 90.15724
+        },
+        {
+          "unvan": "Programcı",
+          "duzey": "Lisans",
+          "kontenjan": 2,
+          "enKucuk": 78.71608,
+          "enBuyuk": 85.06483
+        },
+        {
+          "unvan": "Hemşire",
+          "duzey": "Lisans",
+          "kontenjan": 2,
+          "enKucuk": 77.46668,
+          "enBuyuk": 77.93687
+        },
+        {
+          "unvan": "Bahçıvan",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 1,
+          "enKucuk": 95.0263,
+          "enBuyuk": 95.0263
+        },
+        {
+          "unvan": "Koruma ve Güvenlik Görevlisi",
+          "duzey": "Ortaöğretim",
+          "kontenjan": 1,
+          "enKucuk": 89.21326,
+          "enBuyuk": 89.21326
+        },
+        {
+          "unvan": "İtfaiyeci",
+          "duzey": "Ön lisans",
+          "kontenjan": 1,
+          "enKucuk": 89.63451,
+          "enBuyuk": 89.63451
+        },
+        {
+          "unvan": "Aşçı",
+          "duzey": "Ön lisans",
+          "kontenjan": 1,
+          "enKucuk": 81.75819,
+          "enBuyuk": 81.75819
+        },
+        {
+          "unvan": "Bilgisayar İşletmeni",
+          "duzey": "Ön lisans",
+          "kontenjan": 1,
+          "enKucuk": 89.38719,
+          "enBuyuk": 89.38719
+        },
+        {
+          "unvan": "Puantör",
+          "duzey": "Ön lisans",
+          "kontenjan": 1,
+          "enKucuk": 79.81147,
+          "enBuyuk": 79.81147
+        },
+        {
+          "unvan": "Şehir Plancısı",
+          "duzey": "Lisans",
+          "kontenjan": 1,
+          "enKucuk": 84.85328,
+          "enBuyuk": 84.85328
+        },
+        {
+          "unvan": "Ambar Memuru",
+          "duzey": "Lisans",
+          "kontenjan": 1,
+          "enKucuk": 92.63313,
+          "enBuyuk": 92.63313
+        },
+        {
+          "unvan": "Ekonomist",
+          "duzey": "Lisans",
+          "kontenjan": 1,
+          "enKucuk": 94.06955,
+          "enBuyuk": 94.06955
+        },
+        {
+          "unvan": "Mütercim",
+          "duzey": "Lisans",
+          "kontenjan": 1,
+          "enKucuk": 79.75081,
+          "enBuyuk": 79.75081
+        },
+        {
+          "unvan": "Veteriner Hekim",
+          "duzey": "Lisans",
+          "kontenjan": 1,
+          "enKucuk": 82.73275,
+          "enBuyuk": 82.73275
+        }
+      ],
+      "ozet": {
+        "tercihYapan": 249297,
+        "kodSayisi": 1106,
+        "kontenjan": 2083,
+        "yerlesen": 2082
+      }
+    }
+  ],
+  "eksikDonemler": []
+}
