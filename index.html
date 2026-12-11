@@ -106,10 +106,21 @@
           <div class="grup">
             <span class="grup-baslik">Öncelikli şehirleriniz (opsiyonel)</span>
             <p class="aciklama" style="margin-bottom:8px">
-              Virgülle ayırın. Yalnızca bu illerde açılan kadrolar gösterilir;
-              <strong>boş bırakırsanız tümü</strong> görünür.
+              Seçtiğiniz illerde açılan kadrolar öncelikli listelenir;
+              <strong>hiç seçmezseniz tüm iller</strong> görünür.
             </p>
-            <input type="text" id="pSehir" placeholder="ör. Ankara, İstanbul, İzmir">
+            <div class="sehir-secici">
+              <div class="sehir-secilen" id="pSehirSecilen" aria-live="polite"></div>
+              <div class="sehir-ara-satir">
+                <button type="button" class="secondary" id="pSehirAc" aria-expanded="false" aria-controls="pSehirPanel">📍 İl seç</button>
+                <button type="button" class="link-etyaz" id="pSehirTemizle" hidden>Seçimi temizle</button>
+              </div>
+              <div class="sehir-panel" id="pSehirPanel" hidden>
+                <input type="search" id="pSehirAra" placeholder="İl ara (ör. ank, izmi)" aria-label="İl ara">
+                <div class="sehir-izgara" id="pSehirIzgara" role="group" aria-label="Öncelikli iller"></div>
+              </div>
+            </div>
+            <input type="hidden" id="pSehir" value="">
           </div>
           <div class="grup">
             <span class="grup-baslik">Sahip olduğunuz belgeler</span>

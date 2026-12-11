@@ -263,6 +263,81 @@ function selectDoldur(el, degerler, secili) {
     `<option value="${esc(d)}"${d === secili ? " selected" : ""}>${esc(d)}</option>`).join("");
 }
 
+/* ---------------- Öncelikli şehir seçici ---------------- */
+/** Verideki tüm iller (küçük/büyük harf tekilli). */
+function illerListesi() {
+  const kum = new Set();
+  db.kadrolar.forEach(k => (k.iller || []).forEach(i => kum.add(i)));
+  return [...kum].sort(trSirala);
+}
+
+function pSehirSecimleri() {
+  return ($("pSehir").value || "").split(/[,;]/).map(s => s.trim()).filter(Boolean);
+}
+
+function pSehirYaz(secimler) {
+  $("pSehir").value = secimler.join(", ");
+  pSehirCiz();
+}
+
+/** Seçili illeri rozet olarak çiz + ızgaradaki butonları eşitle. */
+function pSehirCiz() {
+  const secimler = pSehirSecimleri();
+  $("pSehirSecilen").innerHTML = secimler.length
+    ? secimler.map(s =>
+        `<span class="chip-sec">${esc(s)}<button type="button" data-cikar="${esc(s)}" aria-label="${esc(s)} şehrini kaldır">×</button></span>`).join("")
+    : `<span class="sehir-bos">Henüz il seçilmedi — tüm iller gösterilecek.</span>`;
+  $("pSehirTemizle").hidden = !secimler.length;
+
+  const kum = new Set(secimler.map(norm));
+  $("pSehirIzgara").querySelectorAll("button[data-il]").forEach(b => {
+    const secili = kum.has(norm(b.dataset.il));
+    b.classList.toggle("secili", secili);
+    b.setAttribute("aria-pressed", secili ? "true" : "false");
+  });
+}
+
+/** Iller ızgarasını kur (profil formu her açıldığında çağrılır). */
+function pSehirKur() {
+  $("pSehirIzgara").innerHTML = illerListesi()
+    .map(i => `<button type="button" class="sehir-btn" data-il="${esc(i)}" aria-pressed="false">${esc(i)}</button>`).join("");
+  pSehirCiz();
+}
+
+$("pSehirAc").addEventListener("click", () => {
+  const panel = $("pSehirPanel");
+  const acik = panel.hidden;
+  panel.hidden = !acik;
+  $("pSehirAc").setAttribute("aria-expanded", acik ? "true" : "false");
+  if (acik) $("pSehirAra").focus();
+});
+
+$("pSehirAra").addEventListener("input", (e) => {
+  const q = norm(e.target.value);
+  $("pSehirIzgara").querySelectorAll("button[data-il]").forEach(b => {
+    b.hidden = q ? !norm(b.dataset.il).includes(q) : false;
+  });
+});
+
+$("pSehirIzgara").addEventListener("click", (e) => {
+  const b = e.target.closest("button[data-il]");
+  if (!b) return;
+  const il = b.dataset.il;
+  const secimler = pSehirSecimleri();
+  const i = secimler.findIndex(s => norm(s) === norm(il));
+  if (i >= 0) secimler.splice(i, 1);
+  else secimler.push(il);
+  pSehirYaz(secimler);
+});
+
+$("pSehirSecilen").addEventListener("click", (e) => {
+  const b = e.target.closest("button[data-cikar]");
+  if (!b) return;
+  pSehirYaz(pSehirSecimleri().filter(s => s !== b.dataset.cikar));
+});
+
+$("pSehirTemizle").addEventListener("click", () => pSehirYaz([]));
+
 function profilFormKur() {
   const p = db.profil;
   selectDoldur($("pTuru"), KPSS_TURLERI, p.turu);
@@ -271,6 +346,7 @@ function profilFormKur() {
   $("pPuan").value = p.puan != null ? sayiYaz(p.puan) : "";
   $("pYil").value = p.yil || "";
   $("pSehir").value = p.sehir || "";
+  pSehirKur();                                  // şehir ızgarası + rozetler
   const belgeler = p.belgeler || [];
   $("pBilgisayar").checked = belgeler.includes("6225");
   $("pEhliyet").checked = belgeler.includes("6506");

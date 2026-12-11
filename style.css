@@ -732,6 +732,93 @@ body.modal-acik { overflow: hidden; }
   letter-spacing: 0.02em;
 }
 
+/* ---------- Şehir seçici ---------- */
+.sehir-secilen {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+  min-height: 26px;
+  margin-bottom: 10px;
+}
+.chip-sec {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #eef4fb;
+  border: 1px solid var(--cizgi);
+  border-radius: 14px;
+  padding: 3px 9px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--ana);
+}
+.chip-sec button {
+  border: 0;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+  font-size: 1rem;
+  line-height: 1;
+  padding: 0 1px;
+}
+.sehir-bos { color: #6b7280; font-size: 0.88rem; }
+.sehir-ara-satir { display: flex; gap: 12px; align-items: center; }
+.link-etyaz {
+  border: 0;
+  background: none;
+  color: var(--ana);
+  cursor: pointer;
+  font-size: 0.88rem;
+  text-decoration: underline;
+  padding: 0;
+}
+.sehir-panel {
+  border: 1px solid var(--cizgi);
+  background: #fff;
+  border-radius: 10px;
+  padding: 10px;
+  margin-top: 10px;
+}
+.sehir-panel input[type="search"] {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid var(--cizgi);
+  border-radius: 8px;
+  font: inherit;
+  margin-bottom: 8px;
+  background: #fff;
+  color: inherit;
+}
+.sehir-izgara {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(94px, 1fr));
+  gap: 6px;
+  max-height: 240px;
+  overflow: auto;
+  padding: 2px;
+}
+.sehir-btn {
+  padding: 6px 4px;
+  border: 1px solid var(--cizgi);
+  background: #f7f9fc;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.84rem;
+  color: #222;
+  min-width: 0;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+.sehir-btn:hover { border-color: var(--ana); }
+.sehir-btn.secili {
+  background: var(--ana);
+  border-color: var(--ana);
+  color: #fff;
+  font-weight: 700;
+}
+
 /* ---------- Çevrimdışı şeridi ---------- */
 .uyari-cevrimdisi {
   background: #fdecea;
@@ -770,6 +857,11 @@ html[data-tema="karanlik"] .senaryo-taban { background: #2a2410; }
 html[data-tema="karanlik"] .senaryo-taban .senaryo-baslik strong { color: #e8b45c; }
 html[data-tema="karanlik"] .uyari-cevrimdisi { background: #3a1717; border-bottom-color: #5a2626; color: #f0a8a8; }
 html[data-tema="karanlik"] .kod-chip { background: #1d2c42; border-color: var(--cizgi); color: #8fc3f2; }
+html[data-tema="karanlik"] .chip-sec { background: #1d2c42; border-color: var(--cizgi); color: #8fc3f2; }
+html[data-tema="karanlik"] .sehir-panel { background: #0f1826; border-color: #2b3b53; }
+html[data-tema="karanlik"] .sehir-panel input[type="search"] { background: #0f1826; color: #e6edf6; border-color: #2b3b53; }
+html[data-tema="karanlik"] .sehir-btn { background: #1d2c42; color: #cfd8e3; border-color: #2b3b53; }
+html[data-tema="karanlik"] .sehir-bos { color: #8b98ab; }
 html[data-tema="karanlik"] .modal-kapat { color: #a8b6c8; }
 html[data-tema="karanlik"] .modal-kapat:hover { background: #1d2c42; color: #8fc3f2; }
 html[data-tema="karanlik"] .kapat { border-color: var(--cizgi); color: #a8b6c8; }
