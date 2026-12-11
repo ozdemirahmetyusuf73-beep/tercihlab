@@ -356,9 +356,9 @@ button:disabled { opacity: 0.5; cursor: not-allowed; }
 .donem-satir .d-sil:hover { background: #fdecea; }
 
 /* ---------- Alt bilgi ---------- */
-.footer-kur { font-size: 0.78rem; opacity: 0.88; margin-top: 6px; }
+.footer-kur { font-size: 0.78rem; margin-top: 6px; }
 
-footer { text-align: center; padding: 24px 16px 40px; color: #7a8694; font-size: 0.82rem; }
+footer { text-align: center; padding: 24px 16px 40px; color: #5a6472; font-size: 0.82rem; }
 
 /* ---------- Masaüstü nav metni ---------- */
 .nav-kisa { display: none; }
