@@ -711,6 +711,27 @@ body.modal-acik { overflow: hidden; }
 .senaryo-taban .senaryo-baslik strong { color: var(--sari); }
 .senaryo-taban input[type="range"] { accent-color: var(--sari); }
 
+/* ---------- Profil belgeleri ---------- */
+.onay {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 7px 0;
+  cursor: pointer;
+  font-size: 0.94rem;
+}
+.onay input { width: 18px; height: 18px; accent-color: var(--ana); flex: none; margin: 0; }
+.kod-chip {
+  background: #eef4fb;
+  border: 1px solid var(--cizgi);
+  border-radius: 6px;
+  padding: 1px 6px;
+  font-size: 0.76rem;
+  color: var(--ana);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
 /* ---------- Çevrimdışı şeridi ---------- */
 .uyari-cevrimdisi {
   background: #fdecea;
@@ -748,6 +769,7 @@ nav button:focus-visible, .kur:focus-visible { outline-color: #ffd54f; }
 html[data-tema="karanlik"] .senaryo-taban { background: #2a2410; }
 html[data-tema="karanlik"] .senaryo-taban .senaryo-baslik strong { color: #e8b45c; }
 html[data-tema="karanlik"] .uyari-cevrimdisi { background: #3a1717; border-bottom-color: #5a2626; color: #f0a8a8; }
+html[data-tema="karanlik"] .kod-chip { background: #1d2c42; border-color: var(--cizgi); color: #8fc3f2; }
 html[data-tema="karanlik"] .modal-kapat { color: #a8b6c8; }
 html[data-tema="karanlik"] .modal-kapat:hover { background: #1d2c42; color: #8fc3f2; }
 html[data-tema="karanlik"] .kapat { border-color: var(--cizgi); color: #a8b6c8; }

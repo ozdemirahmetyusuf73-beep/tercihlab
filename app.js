@@ -34,7 +34,7 @@ const VERI_SURUMU = 2;
 
 function varsayilanDB() {
   return {
-    profil: { turu: "Lisans", puan: null, alan: "Genel", yil: "", sehir: "" },
+    profil: { turu: "Önlisans", puan: 75.63, alan: "Genel", yil: "", sehir: "", belgeler: ["6225", "6506"], program: "makine" },
     ayarlar: {
       donem: (typeof HEDEF_DONEM !== "undefined" ? HEDEF_DONEM : "2026/2"),
       hazirlik: false,        // tercih penceresi kapalıyken araçları yine de açma
@@ -62,6 +62,21 @@ function yukle() {
         const bos = varsayilanDB();
         const eskiSurum = v.ayarlar ? v.ayarlar.veriSurumu : null;   // kayıtlı sürüm
         db = { ...bos, ...v };
+        if (!db.profil) db.profil = bos.profil;
+        else {
+          // Kullanıcı hiç puan girmemişse → TercihLab varsayılan profilini uygula
+          // (Önlisans · 75.63 · Bilg. İşletmenliği 6225 · B ehliyet 6506 · Makine 3366)
+          if (db.profil.puan == null) {
+            db.profil.turu = bos.profil.turu;
+            db.profil.puan = bos.profil.puan;
+            db.profil.sehir = bos.profil.sehir;
+            if (!db.profil.belgeler) db.profil.belgeler = bos.profil.belgeler;
+            if (db.profil.program === undefined) db.profil.program = bos.profil.program;
+          } else {
+            if (!db.profil.belgeler) db.profil.belgeler = bos.profil.belgeler;     // eski profile belgeleri ekle
+            if (db.profil.program === undefined) db.profil.program = bos.profil.program;
+          }
+        }
         db.profil = { ...bos.profil, ...(v.profil || {}) };
         db.ayarlar = { ...bos.ayarlar, ...(v.ayarlar || {}) };
         delete db.ayarlar.mod;          // tek mod: mod seçimi artık yok
@@ -256,6 +271,10 @@ function profilFormKur() {
   $("pPuan").value = p.puan != null ? sayiYaz(p.puan) : "";
   $("pYil").value = p.yil || "";
   $("pSehir").value = p.sehir || "";
+  const belgeler = p.belgeler || [];
+  $("pBilgisayar").checked = belgeler.includes("6225");
+  $("pEhliyet").checked = belgeler.includes("6506");
+  $("pProgram").value = p.program || "";
   alanGuncelle();
 }
 
@@ -263,6 +282,10 @@ function alanGuncelle() {
   const lisans = $("pTuru").value === "Lisans";
   $("pAlan").disabled = !lisans;
   $("pAlan").style.opacity = lisans ? 1 : 0.5;
+  // Mezuniyet programı yalnızca Önlisans'ta anlamlı (3xxx kodları)
+  const onl = $("pTuru").value === "Önlisans";
+  $("pProgram").disabled = !onl;
+  $("pProgram").style.opacity = onl ? 1 : 0.5;
 }
 
 $("pTuru").addEventListener("change", alanGuncelle);
@@ -278,12 +301,18 @@ $("profilForm").addEventListener("submit", (e) => {
     return;
   }
 
+  const belgeler = [];
+  if ($("pBilgisayar").checked) belgeler.push("6225");
+  if ($("pEhliyet").checked) belgeler.push("6506");
+
   db.profil = {
     turu: $("pTuru").value,
     puan,
     alan: $("pAlan").disabled ? "Genel" : $("pAlan").value,
     yil: $("pYil").value,
-    sehir: $("pSehir").value.trim()
+    sehir: $("pSehir").value.trim(),
+    belgeler,
+    program: $("pProgram").disabled ? "" : $("pProgram").value
   };
   kaydet();
   // Filtre varsayılanını yeni KPSS türüne eşitle (puan türleri kıyaslanamaz)
@@ -292,6 +321,7 @@ $("profilForm").addEventListener("submit", (e) => {
   msg.className = "msg ok";
   simOzetGuncelle();
   simCiz();
+  tercihCiz();
 });
 
 function gecerliPuan() {
@@ -515,7 +545,7 @@ function filtrelerKur() {
   $("fSehir").innerHTML = `<option value="">Tüm iller</option>` +
     [...ilKum].sort(trSirala).map(i => `<option value="${esc(i)}">${esc(i)}</option>`).join("");
 
-  ["fArama", "fTuru", "fAlan", "fIstihdam", "fSehir", "fSirala"].forEach(id =>
+  ["fArama", "fTuru", "fAlan", "fIstihdam", "fSehir", "fOzelKosul", "fSirala"].forEach(id =>
     $(id).addEventListener(id === "fArama" ? "input" : "change", simCiz));
 }
 
@@ -544,12 +574,57 @@ function sehirUyumlu(k) {
   return istenen.some(i => kadroIller.some(x => x === i || x.includes(i) || i.includes(x)));
 }
 
+/* ---------------- Belge / özel koşul eşleşmesi ---------------- */
+/** Sahip olunan belgelerin ÖSYM nitelik kodu → kısa adı. */
+const BELGI_ADLARI = { "6225": "Bilg. İşletmenliği sertifikası", "6506": "B sınıfı ehliyet" };
+
+/** Önlisans mezuniyet programı grupları → ÖSYM 3xxx öğrenim kodları.
+ *  3001 ("herhangi bir önlisans") her zaman ayrıca eşleşir. */
+const PROGRAM_SETLERI = {
+  makine: { ad: "Makine / Makine Teknolojisi", kodlar: ["3366"] },
+  "makine-konstruksiyon": { ad: "Makine Resim ve Konstrüksiyon", kodlar: ["3359"] },
+  "is-makineleri": { ad: "İş Makineleri Operatörlüğü", kodlar: ["3368"] },
+  tarim: { ad: "Tarım Makineleri / Aletleri", kodlar: ["3069"] },
+  gemi: { ad: "Gemi Makineleri", kodlar: ["3312"] }
+};
+
+/** Özel koşul kodu mu? 1xxx cinsiyet · 6xxx sertifika/ehliyet · 7xxx kurum/dil/tecrübe.
+ *  (2xxx/3xxx/4xxx = öğrenim/program şartı, ayrıca değerlendirilir.) */
+function ozelKosulMu(kod) { return /^[167]/.test(String(kod)); }
+
+/** Kadronun öğrenim (3xxx) şartları ile profilin mezuniyet programının eşleşmesi. */
+function ogrenimDurumu(k) {
+  const kodlar = (k.nitelik || []).filter(n => String(n).startsWith("3"));
+  if (!kodlar.length) return { eslesen: [], diger: [] };
+  const benim = new Set();
+  if (db.profil && db.profil.turu === "Önlisans") {
+    benim.add("3001");   // herhangi bir önlisans programı
+    const set = PROGRAM_SETLERI[db.profil.program];
+    if (set) set.kodlar.forEach(c => benim.add(c));
+  }
+  const eslesen = kodlar.filter(c => benim.has(c));
+  // Kadroda tek bir öğrenim şartı bile bize uymuyorsa uygun değiliz;
+  // en az biri tutuyorsa (farklı alt kadrolar) uyarıyı gizle.
+  return { eslesen, diger: eslesen.length ? [] : kodlar };
+}
+
+/** Kadronun özel koşulları ile profilin belgelerinin eşleşmesi. */
+function belgeDurumu(k) {
+  const belgelerim = (db.profil && db.profil.belgeler) || [];
+  const nitelik = k.nitelik || [];
+  const eslesen = belgelerim.filter(b => nitelik.includes(b));
+  const diger = nitelik.filter(n => ozelKosulMu(n) && !eslesen.includes(n));
+  const ogrenim = ogrenimDurumu(k);
+  return { eslesen, diger, ogrenimEslesen: ogrenim.eslesen, ogrenimDiger: ogrenim.diger, var: nitelik.some(ozelKosulMu) };
+}
+
 function filtreliKadrolar() {
   const arama = norm($("fArama").value);
   const tur = $("fTuru").value;
   const alan = $("fAlan").value;
   const istihdam = $("fIstihdam").value;
   const il = $("fSehir").value;
+  const kosul = $("fOzelKosul").value;
   const profiliAtla = tur === "Tüm KPSS türleri";   // kullanıcı açıkça tümünü istiyorsa
 
   gizlenenSayi = 0;
@@ -562,6 +637,12 @@ function filtreliKadrolar() {
     if (istihdam && (k.istihdam || "") !== istihdam) return false;
     if (il && !(k.iller || []).includes(il)) return false;
     if (!sehirUyumlu(k)) { sehirGizlenen++; return false; }
+    if (kosul) {
+      const bd = belgeDurumu(k);
+      if (kosul === "yok" && (bd.var || bd.ogrenimDiger.length)) return false;
+      if (kosul === "belge" && !bd.eslesen.length && !bd.ogrenimEslesen.length) return false;
+      if (kosul === "diger" && !bd.diger.length && !bd.ogrenimDiger.length) return false;
+    }
     if (arama) {
       const hedef = norm([
         k.kurum, k.kadro, k.sehir, k.istihdam, k.puanTuru, k.hizmet,
@@ -577,9 +658,19 @@ function filtreliKadrolar() {
 
   liste = liste.map(k => ({ k, h: hesapla(k, puan) })).filter(x => x.h);
 
-  if (anahtar === "olasilik") liste.sort((a, b) => b.h.p - a.h.p);
-  else if (anahtar === "taban") liste.sort((a, b) => b.h.beklenenTaban - a.h.beklenenTaban);
-  else if (anahtar === "kontenjan") liste.sort((a, b) =>
+  // Başvurabileceği kadrolar önce gelsin: mezuniyet şartı tutmayanlar en sonda,
+  // başka özel koşulu olanlar ortada, şartsız / şartları eşleşenler en başta.
+  const kosulSirasi = (x) => {
+    const bd = belgeDurumu(x.k);
+    if (bd.ogrenimDiger.length) return 2;
+    if (bd.diger.length) return 1;
+    return 0;
+  };
+  const once = (a, b) => kosulSirasi(a) - kosulSirasi(b);
+
+  if (anahtar === "olasilik") liste.sort((a, b) => once(a, b) || b.h.p - a.h.p);
+  else if (anahtar === "taban") liste.sort((a, b) => once(a, b) || b.h.beklenenTaban - a.h.beklenenTaban);
+  else if (anahtar === "kontenjan") liste.sort((a, b) => once(a, b) ||
     (b.k.kontenjan ? Math.max(...Object.values(b.k.kontenjan)) : 0) -
     (a.k.kontenjan ? Math.max(...Object.values(a.k.kontenjan)) : 0));
   else if (anahtar === "sehir") liste.sort((a, b) => trSirala(a.k.sehir || "zz", b.k.sehir || "zz") ||
@@ -618,6 +709,22 @@ function kadroHTML(k, h, ekstra = "") {
     ? `<span class="rozet sari">Rekabet senaryosu: tabanlar ${tabanKaydir > 0 ? "+" : "−"}${sayiYaz(Math.abs(tabanKaydir), 1)}</span>`
     : "";
 
+  // Belge / özel koşul eşleşmesi (6225 Bilg. İşletmenliği · 6506 B ehliyet)
+  // ve öğrenim/program şartı (3xxx — ör. 3366 Makine)
+  const bd = belgeDurumu(k);
+  const belgeRozet = bd.eslesen.length
+    ? `<span class="rozet yesil" title="ÖSYM nitelik kodu: ${bd.eslesen.join(", ")}">✓ Şartı karşılıyorsun: ${bd.eslesen.map(c => BELGI_ADLARI[c] || c).join(" + ")}</span>`
+    : "";
+  const ogrenimRozet = bd.ogrenimEslesen.length
+    ? `<span class="rozet yesil" title="ÖSYM öğrenim kodu: ${bd.ogrenimEslesen.join(", ")}">✓ Mezuniyet şartı tutuyor${bd.ogrenimEslesen.length > 1 ? ` (${bd.ogrenimEslesen.join(", ")})` : ""}</span>`
+    : "";
+  const kosulRozet = bd.diger.length
+    ? `<span class="rozet sari" title="Özel koşul kodları — tercih öncesi kılavuzu kontrol et">⚠ Özel koşul: ${bd.diger.join(", ")}</span>`
+    : "";
+  const ogrenimUyari = bd.ogrenimDiger.length
+    ? `<span class="rozet sari" title="ÖSYM öğrenim kodları — bu kadro senin mezuniyet programınla uyuşmuyor, tercih edemezsin">⚠ Öğrenim şartı: ${bd.ogrenimDiger.join(", ")} uyuşmuyor</span>`
+    : "";
+
   const rozetler = [
     `<span class="rozet gri">KPSS ${esc(k.turler.join(" / "))}</span>`,
     k.puanTuru ? `<span class="rozet gri">${esc(k.puanTuru)}</span>` : "",
@@ -627,7 +734,11 @@ function kadroHTML(k, h, ekstra = "") {
       ((k.iller || []).length ? `<span class="rozet gri">${k.iller.length} il</span>` : ""),
     modRozet,
     kontRozet,
-    senaryoRozet
+    senaryoRozet,
+    belgeRozet,
+    ogrenimRozet,
+    kosulRozet,
+    ogrenimUyari
   ].filter(Boolean).join("");
 
   // Doluluk: son dönemin yerleşen/kontenjan oranı
@@ -705,8 +816,13 @@ function simCiz() {
   const liste = filtreliKadrolar();
   simOzetGuncelle(liste.length);
   const puan = gecerliPuan();
+  const belgeEslesen = liste.filter(x => {
+    const b = belgeDurumu(x.k);
+    return b.eslesen.length || b.ogrenimEslesen.length;
+  }).length;
 
   $("simSayi").textContent = `${liste.length} kadro gösteriliyor.` +
+    (belgeEslesen ? ` ${belgeEslesen} kadroda belgelerinizle/mezuniyetinizle eşleşen şart var — bu kadrolarda rakip havuzu daha dardır.` : "") +
     (gizlenenSayi ? ` ${gizlenenSayi} kadro KPSS türü/alan uyuşmazlığı nedeniyle gizlendi.` : "") +
     (sehirGizlenen ? ` ${sehirGizlenen} kadro öncelikli şehirlerinizin dışında diye gizlendi (Profil → öncelikli şehirler).` : "") +
     (puan == null ? " ⚠ Puan girilmediği için olasılıklar varsayılan hesaplandı." : "");
@@ -1923,6 +2039,7 @@ function detayAc(id) {
   }).join("");
 
   const listemde = db.tercih.includes(k.id);
+  const dbelge = belgeDurumu(k);
 
   $("detayIcerik").innerHTML = `
     <h2>${esc(k.kadro)}</h2>
@@ -1935,6 +2052,10 @@ function detayAc(id) {
       ${k.hizmet ? `<span class="rozet gri">${esc(k.hizmet)}</span>` : ""}
       ${k.sehir ? `<span class="rozet">${esc(k.sehir)}</span>` :
         ((k.iller || []).length ? `<span class="rozet gri">${k.iller.length} il</span>` : "")}
+      ${dbelge.eslesen.map(c => `<span class="rozet yesil" title="ÖSYM nitelik kodu ${c}">✓ ${esc(BELGI_ADLARI[c] || c)}</span>`).join("")}
+      ${dbelge.ogrenimEslesen.length ? `<span class="rozet yesil" title="ÖSYM öğrenim kodu ${dbelge.ogrenimEslesen.join(", ")}">✓ Mezuniyet şartı tutuyor</span>` : ""}
+      ${dbelge.diger.length ? `<span class="rozet sari" title="Tercih öncesi kılavuzu kontrol et">⚠ Özel koşul: ${esc(dbelge.diger.join(", "))}</span>` : ""}
+      ${dbelge.ogrenimDiger.length ? `<span class="rozet sari" title="Bu kadro senin mezuniyet programınla uyuşmuyor">⚠ Öğrenim şartı: ${esc(dbelge.ogrenimDiger.join(", "))} uyuşmuyor</span>` : ""}
     </div>
 
     <div class="detay-blok">

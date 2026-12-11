@@ -87,6 +87,22 @@
               </select>
             </label>
           </div>
+          <div class="row">
+            <label>Mezuniyet programınız (sadece Önlisans)
+              <select id="pProgram">
+                <option value="">Belirtmek istemiyorum</option>
+                <option value="makine">Makine / Makine Teknolojisi (3366)</option>
+                <option value="makine-konstruksiyon">Makine Resim ve Konstrüksiyon (3359)</option>
+                <option value="is-makineleri">İş Makineleri Operatörlüğü (3368)</option>
+                <option value="tarim">Tarım Makineleri / Aletleri (3069)</option>
+                <option value="gemi">Gemi Makineleri (3312)</option>
+              </select>
+            </label>
+            <p class="aciklama" style="margin:0">
+              Seçiminiz ÖSYM 3xxx öğrenim kodlarıyla eşleşir. “Herhangi bir önlisans” (3001)
+              şartı zaten her Önlisans mezunu için otomatik tutar.
+            </p>
+          </div>
           <div class="grup">
             <span class="grup-baslik">Öncelikli şehirleriniz (opsiyonel)</span>
             <p class="aciklama" style="margin-bottom:8px">
@@ -94,6 +110,16 @@
               <strong>boş bırakırsanız tümü</strong> görünür.
             </p>
             <input type="text" id="pSehir" placeholder="ör. Ankara, İstanbul, İzmir">
+          </div>
+          <div class="grup">
+            <span class="grup-baslik">Sahip olduğunuz belgeler</span>
+            <p class="aciklama" style="margin-bottom:8px">
+              İşaretledikleriniz ÖSYM nitelik kodlarıyla eşleşir: bu şartı isteyen kadrolarda
+              <strong>“şartı karşılıyorsun ✓”</strong> rozeti görünür; kadroların diğer özel koşulları
+              ise <strong>sarı “özel koşul”</strong> uyarısıyla işaretlenir.
+            </p>
+            <label class="onay"><input type="checkbox" id="pBilgisayar"> MEB onaylı Bilgisayar İşletmenliği Sertifikası <span class="kod-chip">6225</span></label>
+            <label class="onay"><input type="checkbox" id="pEhliyet"> B sınıfı sürücü belgesi <span class="kod-chip">6506</span></label>
           </div>
           <button type="submit" class="primary">Profili Kaydet</button>
           <p id="profilMsg" class="msg"></p>
@@ -164,6 +190,12 @@
           <select id="fAlan"><option value="">Tüm alanlar</option></select>
           <select id="fIstihdam"><option value="">Tüm istihdam türleri</option></select>
           <select id="fSehir"><option value="">Tüm iller</option></select>
+          <select id="fOzelKosul">
+            <option value="">Özel koşul: tümü</option>
+            <option value="yok">Şartsız kadrolar (bana uyan)</option>
+            <option value="belge">Şartlarım eşleşen</option>
+            <option value="diger">Diğer koşulu olanlar</option>
+          </select>
           <select id="fSirala">
             <option value="olasilik">Olabilirliğe göre sırala</option>
             <option value="taban">Taban puana göre sırala</option>
