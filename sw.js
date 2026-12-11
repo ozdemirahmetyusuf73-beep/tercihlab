@@ -1,7 +1,7 @@
 /* TercihLab — service worker
    Uygulama kabuğunu önbelleğe alır; çevrimdışı çalışmayı sağlar. */
 
-const ONMEK = "tercihlab-v2";
+const ONMEK = "tercihlab-v3";
 
 const KABUK = [
   "./",

@@ -1514,11 +1514,41 @@ $("kopyalaBtn").addEventListener("click", async () => {
     "Tahmini değerlerdir; ÖSYM kılavuzu esastır."
   ];
 
+  const metin = satirlar.join("\n");
   try {
-    await navigator.clipboard.writeText(satirlar.join("\n"));
+    await navigator.clipboard.writeText(metin);
     mesaj("tercihMsg", "Analiz panoya kopyalandı ✓", "ok");
   } catch {
-    mesaj("tercihMsg", "Kopyalama desteklenmiyor. Metni seçip kopyalayın.", "hata");
+    // Yedek1: eski kopyalama yöntemi
+    const gecici = document.createElement("textarea");
+    gecici.value = metin;
+    gecici.setAttribute("readonly", "");
+    gecici.style.cssText = "position:fixed;left:-9999px;top:0;opacity:0";
+    document.body.appendChild(gecici);
+    gecici.select();
+    let kopyalandi = false;
+    try { kopyalandi = document.execCommand("copy"); } catch (_) { /* yoksay */ }
+    document.body.removeChild(gecici);
+
+    if (kopyalandi) {
+      mesaj("tercihMsg", "Analiz panoya kopyalandı ✓ (yedek yöntem)", "ok");
+    } else {
+      // Yedek2: metni ekranda seçili bir kutuda göster
+      let kutu = document.getElementById("kopyaKutu");
+      if (!kutu) {
+        kutu = document.createElement("textarea");
+        kutu.id = "kopyaKutu";
+        kutu.readOnly = true;
+        kutu.rows = 8;
+        kutu.style.cssText = "width:100%;margin-top:8px;font-size:0.85rem;border:1px solid var(--cizgi);border-radius:8px;padding:8px";
+        $("tercihMsg").insertAdjacentElement("afterend", kutu);
+      }
+      kutu.value = metin;
+      kutu.hidden = false;
+      kutu.focus();
+      kutu.select();
+      mesaj("tercihMsg", "Otomatik kopyalama engellendi — aşağıdaki metin seçili, Ctrl/Cmd+C ile kopyalayın.", "hata");
+    }
   }
 });
 
@@ -1904,11 +1934,20 @@ function donemOzetCiz() {
 
 /* ---------------- Toplu dönem girişi ---------------- */
 $("topluOrnek").addEventListener("click", () => {
-  $("topluGiris").value = [
-    "Adalet Bakanlığı; Mübaşir; 78,45; 12",
-    "Adalet Bakanlığı; İcra Memuru (Lisans); 82,10; 40",
-    "Gelir İdaresi Başkanlığı; Gelir Uzman Yardımcısı; 88,00; 25"
-  ].join("\n");
+  // Örnek satırlar veride gerçekten bulunan kadrolardan üretilir → eşleşme hep tutar
+  const aday = db.kadrolar
+    .filter(k => k.puanlar && Object.keys(k.puanlar).length)
+    .sort((a, b) =>
+      (b.kontenjan ? Math.max(...Object.values(b.kontenjan)) : 0) -
+      (a.kontenjan ? Math.max(...Object.values(a.kontenjan)) : 0));
+  if (!aday.length) { mesaj("topluMsg", "Örnek üretilecek kadro bulunamadı.", "hata"); return; }
+
+  $("topluGiris").value = aday.slice(0, 3).map(k => {
+    const d = Object.keys(k.puanlar).sort().pop();
+    const kont = k.kontenjan ? k.kontenjan[d] : null;
+    return [k.kurum, k.kadro, sayiYaz(k.puanlar[d]), kont != null ? String(kont) : ""].join("; ");
+  }).join("\n");
+  mesaj("topluMsg", "Örnek dolduruldu — değerleri 2026/2 için değiştirip “Satırları uygula” deyin.", "ok");
 });
 
 $("topluUygula").addEventListener("click", () => {
@@ -1917,14 +1956,15 @@ $("topluUygula").addEventListener("click", () => {
   const satirlar = ham.split(/\r?\n/).map(s => s.trim()).filter(Boolean);
   if (!satirlar.length) { mesaj("topluMsg", "Önce satırları yapıştırın.", "hata"); return; }
 
-  let guncellenen = 0, bulunamayan = 0;
+  let guncellenen = 0;
+  const eslesmeyen = [];
   const norm2 = s => norm(s).replace(/\s+/g, " ");
 
-  satirlar.forEach(satir => {
+  satirlar.forEach((satir, no) => {
     const parca = satir.includes("\t") ? satir.split("\t")
       : satir.includes(";") ? satir.split(";")
       : satir.split(",");
-    if (parca.length < 3) { bulunamayan++; return; }
+    if (parca.length < 3) { eslesmeyen.push(no + 1); return; }
 
     const kurum = parca[0].trim();
     const kadro = parca[1].trim();
@@ -1937,7 +1977,7 @@ $("topluUygula").addEventListener("click", () => {
       const aday = db.kadrolar.filter(x => norm2(x.kadro) === norm2(kadro));
       if (aday.length === 1) k = aday[0];
     }
-    if (!k) { bulunamayan++; return; }
+    if (!k) { eslesmeyen.push(no + 1); return; }
 
     if (puan != null) { k.puanlar = k.puanlar || {}; k.puanlar[hedef] = puan; }
     if (kont != null) { k.kontenjan = k.kontenjan || {}; k.kontenjan[hedef] = Math.round(kont); }
@@ -1946,7 +1986,9 @@ $("topluUygula").addEventListener("click", () => {
 
   kaydet(); kadroCiz(); simCiz(); durumNotGuncelle(); donemOzetCiz();
   mesaj("topluMsg", `${guncellenen} kadro için ${hedef} güncellendi ✓` +
-    (bulunamayan ? ` · ${bulunamayan} satır eşleşmedi (kurum/kadro adını kontrol edin)` : ""), "ok");
+    (eslesmeyen.length
+      ? ` · ${eslesmeyen.length} satır eşleşmedi (satır no: ${eslesmeyen.join(", ")} — kurum/kadro adı veridekiyle birebir olmalı)`
+      : ""), eslesmeyen.length && !guncellenen ? "hata" : "ok");
   $("topluGiris").value = "";
 });
 
