@@ -236,8 +236,10 @@ function geriSayimKur() {
   }
 
   const kalan = Math.round((hedef - bugun) / gun);
-  $("geriSayimGun").textContent = kalan;
-  $("geriSayimMetin").textContent = "gün " + etiket;
+  $("geriSayimGun").textContent = (kalan === 0 && etiket === "bitmesine") ? "Bugün" : String(kalan);
+  $("geriSayimMetin").textContent = (kalan === 0 && etiket === "bitmesine")
+    ? "son gün"
+    : "gün " + etiket;
   $("geriSayim").classList.toggle("bitti", etiket === "bitmesine");
 }
 
@@ -590,6 +592,7 @@ function pencereCiz() {
 }
 
 function durumKur() {
+  geriSayimKur();          // başlık geri sayımı pencere durumuyla hep uyumlu kalsın
   hedefDonemDoldur();
   durumNotGuncelle();
   pencereCiz();
@@ -2444,6 +2447,9 @@ function baslat() {
 
   // İlk çalıştırma rehberi
   if (!db.ayarlar.rehber) setTimeout(rehberAc, 400);
+
+  // Uzun açık kalan sekmede gün değişince başlık + pencere durumu kendiliğinden tazelenir
+  setInterval(() => { geriSayimKur(); pencereCiz(); }, 60000);
 
   // ?sekme=simulasyon gibi kısayollar (manifest shortcuts)
   const sekme = new URLSearchParams(location.search).get("sekme");
